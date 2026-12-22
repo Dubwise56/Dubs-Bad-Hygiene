@@ -3,10 +3,14 @@
 
   <!-- Pipes -->
 
-  <sewagePipeStuff.label>tuyau</sewagePipeStuff.label>
-  <sewagePipeStuff.description>Tuyauterie pour raccord de plomberie.</sewagePipeStuff.description>
+  <sewagePipeStuff.label>plomberie</sewagePipeStuff.label>
+  <sewagePipeStuff.description>La plomberie qui relie les équipements.</sewagePipeStuff.description>
   
-  <airPipe.label>ligne de ventilation</airPipe.label>
-  <airPipe.description>Tuyaux de ventilation pour climatiseurs.</airPipe.description>
+  <airPipe.label>tuyau de climatisation</airPipe.label>
+  <airPipe.description>Un tuyau qui relie les unités de climatisation.</airPipe.description>
  
+  <sewagePipeHidden.label>plomberie (cachée)</sewagePipeHidden.label>
+  <sewagePipeHidden.description>La plomberie qui relie les équipements (cachée).</sewagePipeHidden.description>
+  <airPipeHidden.label>tuyau de climatisation (caché)</airPipeHidden.label>
+  <airPipeHidden.description>Un tuyau qui relie les unités de climatisation (caché).</airPipeHidden.description>
 </LanguageData>

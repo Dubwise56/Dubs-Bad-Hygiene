@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-<ThirstRateMultiplier.label>Multiplicateur de taux de soif</ThirstRateMultiplier.label>
-<ThirstRateMultiplier.description>Vitesse à laquelle le besoin de soif augmente.</ThirstRateMultiplier.description>
-<HygieneRateMultiplier.label>Multiplicateur de taux d'hygiène</HygieneRateMultiplier.label>
-<HygieneRateMultiplier.description>Vitesse à laquelle le besoin d'hygiène augmente.</HygieneRateMultiplier.description>
-<BladderRateMultiplier.label>Multiplicateur de taux de remplissage de vessie</BladderRateMultiplier.label>
-<BladderRateMultiplier.description>Vitesse à laquelle le taux de remplissage de vessie augmente.</BladderRateMultiplier.description>
+<ThirstRateMultiplier.label>facteur de soif</ThirstRateMultiplier.label>
+<ThirstRateMultiplier.description>Un multiplicateur de la vitesse à laquelle une créature a soif.</ThirstRateMultiplier.description>
+<HygieneRateMultiplier.label>facteur d'hygiène</HygieneRateMultiplier.label>
+<HygieneRateMultiplier.description>Un multiplicateur de la vitesse à laquelle l'hygiène d'une créature baisse.</HygieneRateMultiplier.description>
+<BladderRateMultiplier.label>facteur de vessie</BladderRateMultiplier.label>
+<BladderRateMultiplier.description>Un multiplicateur de la vitesse à laquelle la vessie d'une créature se remplit.</BladderRateMultiplier.description>
 </LanguageData>

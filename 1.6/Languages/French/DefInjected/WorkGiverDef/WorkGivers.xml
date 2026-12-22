@@ -1,64 +1,82 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <DoBillsBurnPit.label>Allumer le foyer</DoBillsBurnPit.label>
-  <DoBillsBurnPit.verb>feu</DoBillsBurnPit.verb>
-  <DoBillsBurnPit.gerund>Allumer</DoBillsBurnPit.gerund>
+  <DoBillsBurnPit.label>travailler à la fosse à brûler</DoBillsBurnPit.label>
+  <DoBillsBurnPit.verb>brûler</DoBillsBurnPit.verb>
+  <DoBillsBurnPit.gerund>brûle</DoBillsBurnPit.gerund>
 
-  <RemoveSewage.label>Pelle à boues d'épuration en barriques</RemoveSewage.label>
-  <RemoveSewage.verb>Enlevez les boues d'épuration</RemoveSewage.verb>
-  <RemoveSewage.gerund>enlever les boues d'épuration</RemoveSewage.gerund>
+  <RemoveSewage.label>mettre les eaux usées en tonneaux</RemoveSewage.label>
+  <RemoveSewage.verb>retirer les eaux usées</RemoveSewage.verb>
+  <RemoveSewage.gerund>retire les eaux usées</RemoveSewage.gerund>
 
-  <UnloadComposter.label>Vider le compost du composteur</UnloadComposter.label>
-  <UnloadComposter.verb>Vide du compost</UnloadComposter.verb>
-  <UnloadComposter.gerund>Vidage le compost</UnloadComposter.gerund>
+  <UnloadComposter.label>retirer le compost du composteur</UnloadComposter.label>
+  <UnloadComposter.verb>retirer le compost</UnloadComposter.verb>
+  <UnloadComposter.gerund>retire le compost</UnloadComposter.gerund>
 
-  <FillComposter.label>Remplir les composteurs</FillComposter.label>
-  <FillComposter.verb>remplit</FillComposter.verb>
-  <FillComposter.gerund>remplissage</FillComposter.gerund>
+  <FillComposter.label>remplir le composteur</FillComposter.label>
+  <FillComposter.verb>remplir</FillComposter.verb>
+  <FillComposter.gerund>remplit</FillComposter.gerund>
 
-  <emptyLatrine.label>Videz les latrines</emptyLatrine.label>
-  <emptyLatrine.verb>vide</emptyLatrine.verb>
-  <emptyLatrine.gerund>vidage</emptyLatrine.gerund>
 
-  <ClearBlockage.label>Supprimer la constipation</ClearBlockage.label>
-  <ClearBlockage.verb>supprimer</ClearBlockage.verb>
-  <ClearBlockage.gerund>supprimer</ClearBlockage.gerund>
+  <ClearBlockage.label>déboucher</ClearBlockage.label>
+  <ClearBlockage.verb>déboucher</ClearBlockage.verb>
+  <ClearBlockage.gerund>débouche</ClearBlockage.gerund>
 
-  <washPatient.label>Nettoyer les patients</washPatient.label>
-  <washPatient.verb>propre</washPatient.verb>
-  <washPatient.gerund>nettoyé</washPatient.gerund>
+  <washPatient.label>laver un patient</washPatient.label>
+  <washPatient.verb>laver</washPatient.verb>
+  <washPatient.gerund>lave</washPatient.gerund>
 
-  <cleanBedpan.label>Bassin de lit propre</cleanBedpan.label>
-  <cleanBedpan.verb>propre</cleanBedpan.verb>
-  <cleanBedpan.gerund>nettoyé</cleanBedpan.gerund>
+  <cleanBedpan.label>vider un bassin</cleanBedpan.label>
+  <cleanBedpan.verb>nettoyer</cleanBedpan.verb>
+  <cleanBedpan.gerund>nettoie</cleanBedpan.gerund>
 
-  <DocCleanBedpan.label>Bassin de lit propre</DocCleanBedpan.label>
-  <DocCleanBedpan.verb>propre</DocCleanBedpan.verb>
-  <DocCleanBedpan.gerund>nettoyé</DocCleanBedpan.gerund>
+  <DocCleanBedpan.label>vider un bassin</DocCleanBedpan.label>
+  <DocCleanBedpan.verb>nettoyer</DocCleanBedpan.verb>
+  <DocCleanBedpan.gerund>nettoie</DocCleanBedpan.gerund>
 
-  <UnloadWashing.label>Vider la machine</UnloadWashing.label>
-  <UnloadWashing.gerund>Vidage de la machine</UnloadWashing.gerund>
-  <UnloadWashing.verb>Vide la machine</UnloadWashing.verb>
+  <UnloadWashing.label>décharger le linge</UnloadWashing.label>
+  <UnloadWashing.gerund>décharge le linge</UnloadWashing.gerund>
+  <UnloadWashing.verb>décharger le linge</UnloadWashing.verb>
   
-  <LoadWashing.label>Remplir la machine</LoadWashing.label>
-  <LoadWashing.gerund>Remplissage de la machine</LoadWashing.gerund>
-  <LoadWashing.verb>Remplit la machine</LoadWashing.verb>
+  <LoadWashing.label>charger le linge</LoadWashing.label>
+  <LoadWashing.gerund>charge le linge</LoadWashing.gerund>
+  <LoadWashing.verb>charger le linge</LoadWashing.verb>
   
   <emptySepticTank.label>vider la fosse septique</emptySepticTank.label>
-  <emptySepticTank.gerund>Vidage</emptySepticTank.gerund>
-  <emptySepticTank.verb>Vide</emptySepticTank.verb>
+  <emptySepticTank.gerund>vide</emptySepticTank.gerund>
+  <emptySepticTank.verb>vider</emptySepticTank.verb>
   
-  <DBHAdministerFluids.label>Administrer des fluides</DBHAdministerFluids.label>
-  <DBHAdministerFluids.gerund>Administration des fluides</DBHAdministerFluids.gerund>
-  <DBHAdministerFluids.verb>Administre des fluides</DBHAdministerFluids.verb>
+  <DBHAdministerFluids.label>faire boire les patients</DBHAdministerFluids.label>
+  <DBHAdministerFluids.gerund>donne à boire à</DBHAdministerFluids.gerund>
+  <DBHAdministerFluids.verb>donner à boire à</DBHAdministerFluids.verb>
   
-  <RefillTub.label>Remplir le bain</RefillTub.label>
-  <RefillTub.gerund>Remplissage du bain</RefillTub.gerund>
-  <RefillTub.verb>Remplit le bain</RefillTub.verb>
   
-  <TipSewage.label>Basculer</TipSewage.label>
-  <TipSewage.gerund>Bascule</TipSewage.gerund>
-  <TipSewage.verb>Basculer</TipSewage.verb>
+  <TipSewage.label>renverser les eaux usées</TipSewage.label>
+  <TipSewage.gerund>renverse</TipSewage.gerund>
+  <TipSewage.verb>renverser</TipSewage.verb>
   
+  <PlaceFertilizer.label>fertiliser</PlaceFertilizer.label>
+  <PlaceFertilizer.verb>fertiliser</PlaceFertilizer.verb>
+  <PlaceFertilizer.gerund>fertilise</PlaceFertilizer.gerund>
+  <DrainWaterTank.label>vidanger l'eau</DrainWaterTank.label>
+  <DrainWaterTank.verb>vidanger</DrainWaterTank.verb>
+  <DrainWaterTank.gerund>vidange</DrainWaterTank.gerund>
+  <DBHAdministerFluidsWarden.label>faire boire les patients</DBHAdministerFluidsWarden.label>
+  <DBHAdministerFluidsWarden.verb>donner à boire à</DBHAdministerFluidsWarden.verb>
+  <DBHAdministerFluidsWarden.gerund>donne à boire à</DBHAdministerFluidsWarden.gerund>
+  <washChild.label>laver un enfant</washChild.label>
+  <washChild.verb>laver</washChild.verb>
+  <washChild.gerund>lave</washChild.gerund>
+  <WardenEmptySepticTank.label>vider la fosse septique</WardenEmptySepticTank.label>
+  <WardenEmptySepticTank.verb>vider</WardenEmptySepticTank.verb>
+  <WardenEmptySepticTank.gerund>vide</WardenEmptySepticTank.gerund>
+  <RefillWater.label>remplir d'eau</RefillWater.label>
+  <RefillWater.verb>remplir</RefillWater.verb>
+  <RefillWater.gerund>remplit</RefillWater.gerund>
+  <WardenRefillWater.label>remplir d'eau</WardenRefillWater.label>
+  <WardenRefillWater.verb>remplir</WardenRefillWater.verb>
+  <WardenRefillWater.gerund>remplit</WardenRefillWater.gerund>
+  <CleanFilthIndoors.label>nettoyer en intérieur</CleanFilthIndoors.label>
+  <CleanFilthIndoors.verb>nettoyer</CleanFilthIndoors.verb>
+  <CleanFilthIndoors.gerund>nettoie</CleanFilthIndoors.gerund>
 </LanguageData>

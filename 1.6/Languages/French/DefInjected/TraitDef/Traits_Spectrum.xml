@@ -2,20 +2,21 @@
 <LanguageData>
   
   <!-- EN: germaphobe -->
-  <Hygienic.degreeDatas.germaphobe.label>germaphobe</Hygienic.degreeDatas.germaphobe.label>
+  <Hygienic.degreeDatas.germaphobe.label>phobie des germes</Hygienic.degreeDatas.germaphobe.label>
   <!-- EN: [PAWN_nameDef] is obsessed with germs and will wash much more frequently than normal. -->
-  <Hygienic.degreeDatas.germaphobe.description>[PAWN_nameDef] est obsédé par les germes et se lavera beaucoup plus souvent que la normale.</Hygienic.degreeDatas.germaphobe.description>
+  <Hygienic.degreeDatas.germaphobe.description>[PAWN_nameDef] est obsédé{PAWN_gender ? : e} par les germes et se lave bien plus souvent que la normale.</Hygienic.degreeDatas.germaphobe.description>
   <!-- EN: hygienic -->
-  <Hygienic.degreeDatas.hygienic.label>propre</Hygienic.degreeDatas.hygienic.label>
+  <Hygienic.degreeDatas.hygienic.label>hygiène stricte</Hygienic.degreeDatas.hygienic.label>
   <!-- EN: [PAWN_nameDef] is very hygienic and will wash more frequently. -->
-  <Hygienic.degreeDatas.hygienic.description>[PAWN_nameDef] est très hygiénique et se lavera plus fréquemment.</Hygienic.degreeDatas.hygienic.description>
+  <Hygienic.degreeDatas.hygienic.description>[PAWN_nameDef] a une hygiène très stricte et se lave plus souvent.</Hygienic.degreeDatas.hygienic.description>
   <!-- EN: unhygienic -->
-  <Hygienic.degreeDatas.unhygienic.label>non hygiénique</Hygienic.degreeDatas.unhygienic.label>
+  <Hygienic.degreeDatas.unhygienic.label>hygiène douteuse</Hygienic.degreeDatas.unhygienic.label>
   <!-- EN: [PAWN_nameDef] is very unhygienic and will wash less frequently. -->
-  <Hygienic.degreeDatas.unhygienic.description>[PAWN_nameDef] est peu hygiénique et se lavera moins fréquemment.</Hygienic.degreeDatas.unhygienic.description>
+  <Hygienic.degreeDatas.unhygienic.description>[PAWN_nameDef] a une hygiène très douteuse et se lave moins souvent.</Hygienic.degreeDatas.unhygienic.description>
   <!-- EN: slob -->
-  <Hygienic.degreeDatas.slob.label>sale</Hygienic.degreeDatas.slob.label>
+  <Hygienic.degreeDatas.slob.label>négligé</Hygienic.degreeDatas.slob.label>
   <!-- EN: [PAWN_nameDef] has very low standards of cleanliness and will only wash when they absolutely have to. -->
-  <Hygienic.degreeDatas.slob.description>[PAWN_nameDef] a des normes de propreté très faibles et ne se lavera que lorsqu'il le faudra absolument.</Hygienic.degreeDatas.slob.description>
+  <Hygienic.degreeDatas.slob.description>[PAWN_nameDef] se soucie très peu de la propreté et ne se lave qu'en cas d'absolue nécessité.</Hygienic.degreeDatas.slob.description>
   
+  <Hygienic.degreeDatas.slob.labelFemale>négligée</Hygienic.degreeDatas.slob.labelFemale>
 </LanguageData>

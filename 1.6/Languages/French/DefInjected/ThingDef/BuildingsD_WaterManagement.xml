@@ -3,43 +3,49 @@
 
   <!-- Sewage Systems -->
   
-  <WaterButt.label>Citerne</WaterButt.label>
-  <WaterButt.description>Stocke l'eau pour une utilisation dans les systèmes alimentés en eau. Si l’eau contenue devient contaminée, le réservoir doit être drainé.</WaterButt.description>
+  <WaterButt.label>récupérateur d'eau</WaterButt.label>
+  <WaterButt.description>Stocke l'eau des équipements raccordés. Se remplit lentement quand il pleut. L'eau doit être vidangée si elle est contaminée. Capacité : 100.</WaterButt.description>
   
   <WaterTowerS.label>château d'eau</WaterTowerS.label>
-  <WaterTowerS.description>Stocke l'eau pour une utilisation dans les systèmes alimentés en eau. Si l'eau contaminée est contaminée, le réservoir doit être vidé.</WaterTowerS.description>
+  <WaterTowerS.description>Stocke l'eau des équipements raccordés. L'eau doit être vidangée si elle est contaminée. Capacité : 8 000.</WaterTowerS.description>
 
-  <WaterTowerL.label>Grand réservoir d'eau</WaterTowerL.label>
-  <WaterTowerL.description>Stocke l'eau pour une utilisation dans les systèmes alimentés en eau. Si l'eau contaminée est contaminée, le réservoir doit être vidé.</WaterTowerL.description>
+  <WaterTowerL.label>grand château d'eau</WaterTowerL.label>
+  <WaterTowerL.description>Stocke l'eau des équipements raccordés. L'eau doit être vidangée si elle est contaminée. Capacité : 50 000.</WaterTowerL.description>
 
-  <SewageOutlet.label>Sortie des eaux usée</SewageOutlet.label>
-  <SewageOutlet.description>Peut être placé n'importe où Les eaux usées sont distribuées sur le sol ou dans l'eau. La pollution disparaît avec le temps, les arbres et la pluie accélèrent le processus.</SewageOutlet.description>
+  <SewageOutlet.label>évacuation d'eaux usées</SewageOutlet.label>
+  <SewageOutlet.description>Peut être placée n'importe où. Les eaux usées s'accumulent et s'étendent sur le sol, ou se dispersent dans l'eau. Elles disparaissent avec le temps ; les arbres, l'eau et la pluie accélèrent ce processus.</SewageOutlet.description>
 
   <SewageTreatment.label>traitement des eaux usées</SewageTreatment.label>
-  <SewageTreatment.description>Nettoie lentement les eaux usées au fil du temps. Les eaux usées sont d'abord envoyées aux stations d'épuration où 90% sont éliminées, les 10% restants sont envoyés aux sorties d'eaux usées, lorsque la pleine capacité est atteinte, les eaux usées en excès sont envoyées directement aux sorties d'eaux usées sans traitement.</SewageTreatment.description>
+  <SewageTreatment.description>Épure lentement les eaux usées. Une fois la capacité atteinte, l'excédent part directement vers les évacuations, sans traitement.</SewageTreatment.description>
 
   <SewageSepticTank.label>fosse septique</SewageSepticTank.label>
-  <SewageSepticTank.description>Nettoie lentement les eaux usées au fil du temps. Les eaux usées sont d'abord dirigées vers la fosse septique, lorsqu'elles atteignent leur capacité maximale, les eaux usées en excès sont envoyées aux sorties des eaux usées..</SewageSepticTank.description>
+  <SewageSepticTank.description>Épure lentement les eaux usées. Elles sont d'abord dirigées vers les fosses septiques. Une fois celles-ci pleines, l'excédent part vers les évacuations.</SewageSepticTank.description>
 
-  <WaterTreatment.label>Usine de traitement de l'eau</WaterTreatment.label>
-  <WaterTreatment.description>Nettoie 99,99% des germes! Filtre l'eau existante dans les tours de stockage et toute eau consommée par les robinets, éliminant ainsi le risque de maladie.</WaterTreatment.description>
+  <WaterTreatment.label>traitement de l'eau</WaterTreatment.label>
+  <WaterTreatment.description>Élimine 99,99 % des germes ! Filtre l'eau des châteaux d'eau et celle des équipements, ce qui élimine le risque de maladie.</WaterTreatment.description>
 
-  <ElectricPump.label>Pompe électrique</ElectricPump.label>
-  <ElectricPump.description>Pompe l'eau du puits dans les châteaux d'eau.\n\nCapacité de la pompe: 1500 L/Jour</ElectricPump.description>
+  <ElectricPump.label>pompe électrique</ElectricPump.label>
+  <ElectricPump.description>Pompe l'eau des puits vers les châteaux d'eau. Capacité : 1 500 L/jour.</ElectricPump.description>
 
-  <WindPump.label>Pompe à vent</WindPump.label>
-  <WindPump.description>Une pompe éolienne.\n\nPompe l'eau du puits dans les châteaux d'eau.\n\nCapacité de la pompe: 3000 L/Jour</WindPump.description>
+  <WindPump.label>éolienne de pompage</WindPump.label>
+  <WindPump.description>Pompe l'eau des puits vers les châteaux d'eau. Capacité : 3 000 L/jour.</WindPump.description>
 
-  <WindPumpStuffed.label>Pompe à vent</WindPumpStuffed.label>
-  <WindPumpStuffed.description>Pompe l'eau des puits vers les châteaux d'eau. Capacité de pompage: 3000 L / jour</WindPumpStuffed.description>
 
   <PumpingStation.label>station de pompage</PumpingStation.label>
-  <PumpingStation.description>Pompe l'eau du puits dans les châteaux d'eau.\n\nCapacité de la pompe: 10000 L/Jour</PumpingStation.description>
+  <PumpingStation.description>Pompe l'eau des puits vers les châteaux d'eau. Capacité : 10 000 L/jour.</PumpingStation.description>
  
   <WaterWellInlet.label>puits</WaterWellInlet.label>
-  <WaterWellInlet.description>Un puits est une structure d'extraction d'eau d'une nape phréatique. La présence d'eaux usées ou d'autres contaminants réduit la qualité de l'eau et peut entraîner une contamination.</WaterWellInlet.description>
+  <WaterWellInlet.description>Donne accès à l'eau souterraine, que des pompes peuvent puiser. Les eaux usées et les autres pollutions réduisent la qualité de l'eau et peuvent la contaminer.</WaterWellInlet.description>
 
   <DeepWaterWellInlet.label>puits profond</DeepWaterWellInlet.label>
-  <DeepWaterWellInlet.description>Un puits est une structure d'extraction d'eau d'une nape phréatique. La présence d'eaux usées ou d'autres contaminants réduit la qualité de l'eau et peut entraîner une contamination.\n\nAtteinds une plus profonde et grande réserve.</DeepWaterWellInlet.description>
+  <DeepWaterWellInlet.description>Donne accès à une grande zone d'eau souterraine, que des pompes peuvent puiser. Les puits profonds ne sont pas affectés par la pollution.</DeepWaterWellInlet.description>
 
+  <SewageDumpPort.label>sas d'évacuation des eaux usées</SewageDumpPort.label>
+  <SewageDumpPort.description>Un sas étanche d'évacuation des eaux usées pour vaisseaux. Relié à des toilettes à vide, il rejette les déchets dans le vide spatial en toute sécurité.\nDoit être monté sur un mur extérieur du vaisseau.</SewageDumpPort.description>
+  <CryogenicExtractionNode.label>nœud d'extraction cryogénique</CryogenicExtractionNode.label>
+  <CryogenicExtractionNode.description>Extrait et sublime les glaces volatiles prises sous le régolithe des astéroïdes. Produit de l'eau utilisable et dégage beaucoup de chaleur : à manier avec prudence dans un espace clos.</CryogenicExtractionNode.description>
+  <SpacerWaterRecoverySystem.label>système de récupération d'eau</SpacerWaterRecoverySystem.label>
+  <SpacerWaterRecoverySystem.description>Un module de recyclage compact très efficace, qui récupère et réutilise l'eau des douches et des lavabos.</SpacerWaterRecoverySystem.description>
+  <WaterTankSmall.label>réservoir d'eau</WaterTankSmall.label>
+  <WaterTankSmall.description>Stocke l'eau des équipements raccordés. L'eau doit être vidangée si elle est contaminée. Capacité : 2 000.</WaterTankSmall.description>
 </LanguageData>

@@ -1,31 +1,48 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Washing.label>laver</Washing.label>
-  <Washing.labelNoun>laver</Washing.labelNoun>
+  <Washing.label>toilette</Washing.label>
+  <Washing.labelNoun>toilette</Washing.labelNoun>
 
-  <BadHygiene.label>Mauvaise hygiène</BadHygiene.label>
-  <BadHygiene.stages.moderate.label>modérément</BadHygiene.stages.moderate.label>
-  <BadHygiene.stages.severe.label>sérieusement</BadHygiene.stages.severe.label>
-  <BadHygiene.stages.extreme.label>dégoûtant</BadHygiene.stages.extreme.label>
+  <BadHygiene.label>manque d'hygiène</BadHygiene.label>
+  <BadHygiene.stages.moderate.label>modéré</BadHygiene.stages.moderate.label>
+  <BadHygiene.stages.severe.label>sévère</BadHygiene.stages.severe.label>
+  <BadHygiene.stages.extreme.label>extrême</BadHygiene.stages.extreme.label>
 
-  <Diarrhea.label>Diarrhée</Diarrhea.label>
-  <Diarrhea.stages.recovering.label>se remet</Diarrhea.stages.recovering.label>
+  <Diarrhea.label>diarrhée</Diarrhea.label>
+  <Diarrhea.stages.recovering.label>rétablissement</Diarrhea.stages.recovering.label>
 
   <Dysentery.label>dysenterie</Dysentery.label>
-  <Dysentery.stages.0.label>modérément (caché)</Dysentery.stages.0.label>
-  <Diarrhea.stages.1.label>sérieusement</Diarrhea.stages.1.label>
-  <Diarrhea.stages.2.label>dégoûtant</Diarrhea.stages.2.label>
   
   <Cholera.label>choléra</Cholera.label>
-  <Cholera.stages.0.label>modérément (caché)</Cholera.stages.0.label>
 
-  <DBHDehydration.label>déshydration</DBHDehydration.label>
-  <DBHDehydration.stages.trivial.label>débutante</DBHDehydration.stages.trivial.label>
-  <DBHDehydration.stages.minor.label>faible</DBHDehydration.stages.minor.label>
-  <DBHDehydration.stages.moderate.label>modérément</DBHDehydration.stages.moderate.label>
-  <DBHDehydration.stages.severe.label>sérieusement</DBHDehydration.stages.severe.label>
-  <DBHDehydration.stages.extreme.label>Critique</DBHDehydration.stages.extreme.label>
+  <DBHDehydration.label>déshydratation</DBHDehydration.label>
+  <DBHDehydration.stages.trivial.label>insignifiante</DBHDehydration.stages.trivial.label>
+  <DBHDehydration.stages.minor.label>mineure</DBHDehydration.stages.minor.label>
+  <DBHDehydration.stages.moderate.label>modérée</DBHDehydration.stages.moderate.label>
+  <DBHDehydration.stages.severe.label>sévère</DBHDehydration.stages.severe.label>
+  <DBHDehydration.stages.extreme.label>extrême</DBHDehydration.stages.extreme.label>
 
 
+  <Washing.description>toilette</Washing.description>
+  <BadHygiene.description>Le manque d'hygiène augmente le risque de maladie et nuit aux relations sociales.</BadHygiene.description>
+  <Diarrhea.description>La diarrhée se traduit par des selles molles et liquides.</Diarrhea.description>
+  <Diarrhea.stages.major.label>majeure</Diarrhea.stages.major.label>
+  <Diarrhea.stages.initial.label>initiale</Diarrhea.stages.initial.label>
+  <Dysentery.description>La dysenterie est une gastro-entérite qui provoque des diarrhées sanglantes.</Dysentery.description>
+  <Dysentery.stages.minor.label>mineure</Dysentery.stages.minor.label>
+  <Dysentery.stages.major.label>majeure</Dysentery.stages.major.label>
+  <Dysentery.stages.extreme.label>extrême</Dysentery.stages.extreme.label>
+  <Cholera.description>Le choléra est une maladie infectieuse qui provoque de fortes diarrhées aqueuses, pouvant entraîner une déshydratation et même la mort sans traitement.</Cholera.description>
+  <Cholera.stages.minor.label>mineur</Cholera.stages.minor.label>
+  <Cholera.stages.major.label>majeur</Cholera.stages.major.label>
+  <Cholera.stages.extreme-0.label>extrême</Cholera.stages.extreme-0.label>
+  <Cholera.stages.extreme-1.label>extrême</Cholera.stages.extreme-1.label>
+  <DBHDehydration.description>La déshydratation survient quand la perte de liquides corporels, surtout d'eau, dépasse l'apport.</DBHDehydration.description>
+  <BionicBladder.label>vessie bionique</BionicBladder.label>
+  <BionicBladder.labelNoun>une vessie bionique</BionicBladder.labelNoun>
+  <BionicBladder.description>Une vessie bionique installée.</BionicBladder.description>
+  <HygieneEnhancer.label>activateur d'hygiène</HygieneEnhancer.label>
+  <HygieneEnhancer.labelNoun>un activateur d'hygiène</HygieneEnhancer.labelNoun>
+  <HygieneEnhancer.description>Un activateur d'hygiène installé.</HygieneEnhancer.description>
 </LanguageData>
