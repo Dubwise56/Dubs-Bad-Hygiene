@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BionicBladder.label>vessie bionique</BionicBladder.label>
+  <BionicBladder.description>Une vessie artificielle avancée. Un système de recyclage chimique décompose les déchets du corps en molécules qui sont réutilisées, le reste étant rejeté sous forme de gaz. Seul inconvénient : elle donne des flatulences.</BionicBladder.description>
+  <HygieneEnhancer.label>activateur d'hygiène</HygieneEnhancer.label>
+  <HygieneEnhancer.description>Libère des mécanites qui décomposent les cellules mortes et autres impuretés de la peau et des cheveux, et les rejettent dans l'air sans danger.</HygieneEnhancer.description>
+</LanguageData>

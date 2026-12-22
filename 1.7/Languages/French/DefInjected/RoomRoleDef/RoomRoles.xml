@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PublicBathroom.label>Salle de bain publique</PublicBathroom.label>
-  <PrivateBathroom.label>Salle de bain privée</PrivateBathroom.label>
-  <PublicRestroom.label>toilettes publiques</PublicRestroom.label>
+  <PublicBathroom.label>salle de bain publique</PublicBathroom.label>
+  <PrivateBathroom.label>salle de bain privée</PrivateBathroom.label>
 
 
+  <SaunaRoom.label>sauna</SaunaRoom.label>
 </LanguageData>

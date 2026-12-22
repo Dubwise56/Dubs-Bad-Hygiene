@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DBHMosaicTile.label>carrelage mosaïque</DBHMosaicTile.label>
+  <DBHMosaicTile.description>Un carrelage mosaïque en acier, élégant dans les salles de bain et les cuisines.</DBHMosaicTile.description>
+  <DBHMosaicSandstone.description>Un carrelage mosaïque en pierre soigneusement taillée et ajustée, élégant dans les salles de bain et les cuisines.</DBHMosaicSandstone.description>
+  <DBHMosaicSandstone.label>carrelage mosaïque en grès</DBHMosaicSandstone.label>
+  <DBHMosaicGranite.description>Un carrelage mosaïque en pierre soigneusement taillée et ajustée, élégant dans les salles de bain et les cuisines.</DBHMosaicGranite.description>
+  <DBHMosaicGranite.label>carrelage mosaïque en granite</DBHMosaicGranite.label>
+  <DBHMosaicLimestone.description>Un carrelage mosaïque en pierre soigneusement taillée et ajustée, élégant dans les salles de bain et les cuisines.</DBHMosaicLimestone.description>
+  <DBHMosaicLimestone.label>carrelage mosaïque en calcaire</DBHMosaicLimestone.label>
+  <DBHMosaicSlate.description>Un carrelage mosaïque en pierre soigneusement taillée et ajustée, élégant dans les salles de bain et les cuisines.</DBHMosaicSlate.description>
+  <DBHMosaicSlate.label>carrelage mosaïque en ardoise</DBHMosaicSlate.label>
+  <DBHMosaicMarble.description>Un carrelage mosaïque en pierre soigneusement taillée et ajustée, élégant dans les salles de bain et les cuisines.</DBHMosaicMarble.description>
+  <DBHMosaicMarble.label>carrelage mosaïque en marbre</DBHMosaicMarble.label>
+  <PoolWater.tools.water.label>eau</PoolWater.tools.water.label>
+  <PoolWater.label>eau de piscine</PoolWater.label>
+</LanguageData>

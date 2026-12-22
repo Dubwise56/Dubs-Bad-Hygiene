@@ -1,19 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <HygieneLevel.stages.0.label>crasseux</HygieneLevel.stages.0.label>
-  <HygieneLevel.stages.0.description>On dirait que j'ai nagé dans des eaux usées.</HygieneLevel.stages.0.description>
-  <HygieneLevel.stages.1.label>sale</HygieneLevel.stages.1.label>
-  <HygieneLevel.stages.1.description>Je me sens un peu sale.</HygieneLevel.stages.1.description>
-  <HygieneLevel.stages.2.label>propre</HygieneLevel.stages.2.label>
-  <HygieneLevel.stages.2.description>Je me sens frais et propre.</HygieneLevel.stages.2.description>
-  <HygieneLevel.stages.3.label>reluisant</HygieneLevel.stages.3.label>
-  <HygieneLevel.stages.3.description>Je ne pourrai pas être plus propre!</HygieneLevel.stages.3.description>
-
-  <BowelLevel.stages.0.label>va éclater</BowelLevel.stages.0.label>
-  <BowelLevel.stages.0.description>Je dois aller aux toilettes, sinon je vais éclater !</BowelLevel.stages.0.description>
-  <BowelLevel.stages.1.label>veux aller à la salle de bain</BowelLevel.stages.1.label>
-  <BowelLevel.stages.1.description>Je dois aller à la salle de bain.</BowelLevel.stages.1.description>
 
 
+
+  <HygieneLevel.stages.filthy.label>crasse</HygieneLevel.stages.filthy.label>
+  <HygieneLevel.stages.filthy.description>Je pue comme si j'avais nagé dans les eaux usées.</HygieneLevel.stages.filthy.description>
+  <HygieneLevel.stages.grimy.label>saleté</HygieneLevel.stages.grimy.label>
+  <HygieneLevel.stages.grimy.description>Je me sens un peu sale.</HygieneLevel.stages.grimy.description>
+  <HygieneLevel.stages.clean.label>propreté</HygieneLevel.stages.clean.label>
+  <HygieneLevel.stages.clean.description>Je me sens propre.</HygieneLevel.stages.clean.description>
+  <HygieneLevel.stages.squeaky_clean.label>propreté impeccable</HygieneLevel.stages.squeaky_clean.label>
+  <HygieneLevel.stages.squeaky_clean.description>Je suis d'une propreté impeccable !</HygieneLevel.stages.squeaky_clean.description>
+  <BowelLevel.stages.bursting.label>envie pressante</BowelLevel.stages.bursting.label>
+  <BowelLevel.stages.bursting.description>J'ai une envie si pressante que je vais exploser !</BowelLevel.stages.bursting.description>
+  <BowelLevel.stages.need_the_bathroom.label>besoin d'aller aux toilettes</BowelLevel.stages.need_the_bathroom.label>
+  <BowelLevel.stages.need_the_bathroom.description>Il faut que j'aille aux toilettes.</BowelLevel.stages.need_the_bathroom.description>
 </LanguageData>

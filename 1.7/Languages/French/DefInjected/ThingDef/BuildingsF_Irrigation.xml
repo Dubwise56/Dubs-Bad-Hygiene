@@ -3,19 +3,17 @@
 
   <!-- Irrigation -->
 
-  <IrrigationSprinkler.label>arroseur (irrigation)</IrrigationSprinkler.label>
-  <IrrigationSprinkler.description>Arrosez l'environnement chaque matin pour améliorer la fertilité du sol pendant la journée. Nécessite de grandes quantités d'eau des tours d'eau lors de la pulvérisation.</IrrigationSprinkler.description>
+  <IrrigationSprinkler.label>arroseur</IrrigationSprinkler.label>
+  <IrrigationSprinkler.description>Arrose les environs une fois par matin pour améliorer la fertilité du sol toute la journée. Utilise 1 000 L chaque matin au rayon maximal.</IrrigationSprinkler.description>
 
-  <FireSprinkler.label>Arroseur (Incendie)</FireSprinkler.label>
-  <FireSprinkler.description>Déclenché par le feu ou à la main, éteinds les flammes avec un jet d'eau</FireSprinkler.description>
+  <FireSprinkler.label>extincteur automatique</FireSprinkler.label>
+  <FireSprinkler.description>Se déclenche en cas d'incendie ou de forte température. Éteint les flammes en pulvérisant de l'eau.</FireSprinkler.description>
 
-  <plumbingValve.label>robinet sanitaire</plumbingValve.label>
-  <plumbingValve.description>Ouvre ou ferme les connexions entre les tubes.</plumbingValve.description>
+  <plumbingValve.label>vanne de plomberie</plumbingValve.label>
+  <plumbingValve.description>Ouvre ou ferme la liaison entre des tuyaux.</plumbingValve.description>
 
-  <BiosolidsComposter.label>Biosolides composteurs</BiosolidsComposter.label>
-  <BiosolidsComposter.description>Un composteur pour transformer les boues d'épuration en engrais pour augmenter la fertilité du terrain fertilisable.</BiosolidsComposter.description>
+  <BiosolidsComposter.label>composteur de biosolides</BiosolidsComposter.label>
+  <BiosolidsComposter.description>Un composteur qui transforme les eaux usées en engrais, pour améliorer la fertilité des terrains meubles.</BiosolidsComposter.description>
 
-  <BiosolidFertilizer.label>Engrais biosolides</BiosolidFertilizer.label>
-  <BiosolidFertilizer.description>Zone d'édition avec engrais biosolide. Augmente la fertilité du sol. Tient environ 1 an.</BiosolidFertilizer.description>
 
 </LanguageData>

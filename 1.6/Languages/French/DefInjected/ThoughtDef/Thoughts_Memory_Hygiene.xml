@@ -1,67 +1,69 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   
-  <DrankCleanWater.stages.0.label>A bu de l'eau fraîche et potable</DrankCleanWater.stages.0.label>
-  <DrankCleanWater.stages.0.description>Rafraîchi.</DrankCleanWater.stages.0.description>
 
-  <DrankDirtyWater.stages.0.label>A bu de l'eau non potable</DrankDirtyWater.stages.0.label>
-  <DrankDirtyWater.stages.0.description>Dégoûtant, j'ai bu de l'eau contaminée.</DrankDirtyWater.stages.0.description>
 
-  <DrankUrine.stages.Drank_Urine.label>Urine bue</DrankUrine.stages.Drank_Urine.label>
-  <DrankUrine.stages.Drank_Urine.description>Dégoûtant, ce n'était pas une bonne idée.</DrankUrine.stages.Drank_Urine.description>
 
-  <WashPrivacy.stages.embarrassed.label>embarrassé</WashPrivacy.stages.embarrassed.label>
-  <WashPrivacy.stages.embarrassed.description>Quelqu'un m'a vu me baigner et ça m'a mis mal à l'aise.</WashPrivacy.stages.embarrassed.description>
+  <WashPrivacy.stages.embarrassed.label>gêne</WashPrivacy.stages.embarrassed.label>
+  <WashPrivacy.stages.embarrassed.description>Quelqu'un m'a vu{PAWN_gender ? : e} me laver et cela m'a gêné{PAWN_gender ? : e}.</WashPrivacy.stages.embarrassed.description>
 
-  <ToiletPrivacy.stages.embarrassed.label>embarrassé</ToiletPrivacy.stages.embarrassed.label>
-  <ToiletPrivacy.stages.embarrassed.description>Quelqu'un est venu vers moi pendant que j'utilisais les toilettes!</ToiletPrivacy.stages.embarrassed.description>
+  <ToiletPrivacy.stages.embarrassed.label>gêne</ToiletPrivacy.stages.embarrassed.label>
+  <ToiletPrivacy.stages.embarrassed.description>Quelqu'un a ouvert la porte pendant que j'étais aux toilettes.</ToiletPrivacy.stages.embarrassed.description>
 
-  <SoiledSelf.stages.soiled_myself.label>Tombé</SoiledSelf.stages.soiled_myself.label>
-  <SoiledSelf.stages.soiled_myself.description>Je ne pouvais plus le tenir et me suis assis.</SoiledSelf.stages.soiled_myself.description>
+  <SoiledSelf.stages.soiled_myself.label>accident</SoiledSelf.stages.soiled_myself.label>
+  <SoiledSelf.stages.soiled_myself.description>Je n'ai pas pu me retenir plus longtemps et je me suis fait dessus.</SoiledSelf.stages.soiled_myself.description>
 
-  <HotShower.stages.Hot_Shower.label>douche chaude</HotShower.stages.Hot_Shower.label>
-  <HotShower.stages.Hot_Shower.description>J'ai eu une bonne douche chaude.</HotShower.stages.Hot_Shower.description>
 
-  <HotBath.stages.Hot_Bath.label>Bain chaud</HotBath.stages.Hot_Bath.label>
-  <HotBath.stages.Hot_Bath.description>J'ai eu un bon bain chaud.</HotBath.stages.Hot_Bath.description>
 
-  <ColdBath.stages.Cold_Bath.label>Bain froid</ColdBath.stages.Cold_Bath.label>
-  <ColdBath.stages.Cold_Bath.description>J'ai eu un bon bain froid rafraîchissant.</ColdBath.stages.Cold_Bath.description>
 
-  <ColdShower.stages.Cold_Shower.label>Douche froide</ColdShower.stages.Cold_Shower.label>
-  <ColdShower.stages.Cold_Shower.description>J'ai eu une bonne douche froide rafraîchissante.</ColdShower.stages.Cold_Shower.description>
 
-  <ColdWater.stages.Cold_Water.label>l'eau froide</ColdWater.stages.Cold_Water.label>
-  <ColdWater.stages.Cold_Water.description>Il n'y avait pas d'eau chaude!</ColdWater.stages.Cold_Water.description>
 
-  <tookDump.stages.Relieved_myself.label>J'étais soulagé</tookDump.stages.Relieved_myself.label>
-  <tookDump.stages.Relieved_myself.description>Aaaah, beaucoup mieux.</tookDump.stages.Relieved_myself.description>
 
-  <openDefecation.stages.Open_defecation.label>Douleur de l'intestin terminé</openDefecation.stages.Open_defecation.label>
-  <openDefecation.stages.Open_defecation.description>Je devais me soulager en plein air.</openDefecation.stages.Open_defecation.description>
 
-  <UsedPrivateBathroom.stages.awful_bathroom.label>Salle de bain terrible</UsedPrivateBathroom.stages.awful_bathroom.label>
-  <UsedPrivateBathroom.stages.awful_bathroom.description>Ma salle de bain est un endroit terrible.</UsedPrivateBathroom.stages.awful_bathroom.description>
+  <UsedPrivateBathroom.stages.awful_bathroom.label>salle de bain horrible</UsedPrivateBathroom.stages.awful_bathroom.label>
+  <UsedPrivateBathroom.stages.awful_bathroom.description>Ma salle de bain est un endroit horrible.</UsedPrivateBathroom.stages.awful_bathroom.description>
 
-  <UsedPrivateBathroom.stages.slightly_impressive_bathroom.label>Salle de bain correcte</UsedPrivateBathroom.stages.slightly_impressive_bathroom.label>
-  <UsedPrivateBathroom.stages.slightly_impressive_bathroom.description>Ma salle de bain est ok.</UsedPrivateBathroom.stages.slightly_impressive_bathroom.description>
+  <UsedPrivateBathroom.stages.slightly_impressive_bathroom.label>salle de bain légèrement impressionnante</UsedPrivateBathroom.stages.slightly_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.slightly_impressive_bathroom.description>Ma salle de bain est en fait légèrement impressionnante. Elle me plaît.</UsedPrivateBathroom.stages.slightly_impressive_bathroom.description>
 
-  <UsedPrivateBathroom.stages.impressive_bathroom.label>Salle de bain impressionnante</UsedPrivateBathroom.stages.impressive_bathroom.label>
-  <UsedPrivateBathroom.stages.impressive_bathroom.description>Ma salle de bain est impressionnante. J'aime ça!</UsedPrivateBathroom.stages.impressive_bathroom.description>
+  <UsedPrivateBathroom.stages.impressive_bathroom.label>salle de bain impressionnante</UsedPrivateBathroom.stages.impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.impressive_bathroom.description>Ma salle de bain est impressionnante. Je l'adore !</UsedPrivateBathroom.stages.impressive_bathroom.description>
 
-  <UsedPrivateBathroom.stages.very_impressive_bathroom.label>Grande salle de bain</UsedPrivateBathroom.stages.very_impressive_bathroom.label>
-  <UsedPrivateBathroom.stages.very_impressive_bathroom.description>Ma salle de bain est fantastique. Je l'aime!</UsedPrivateBathroom.stages.very_impressive_bathroom.description>
+  <UsedPrivateBathroom.stages.very_impressive_bathroom.label>salle de bain très impressionnante</UsedPrivateBathroom.stages.very_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.very_impressive_bathroom.description>Ma salle de bain est très impressionnante. C'est le meilleur endroit du monde !</UsedPrivateBathroom.stages.very_impressive_bathroom.description>
 
-  <UsedPrivateBathroom.stages.extremely_impressive_bathroom.label>Salle de bain très impressionnant</UsedPrivateBathroom.stages.extremely_impressive_bathroom.label>
-  <UsedPrivateBathroom.stages.extremely_impressive_bathroom.description>Ma salle de bain est très impressionnante. C'est le meilleur endroit au monde!</UsedPrivateBathroom.stages.extremely_impressive_bathroom.description>
+  <UsedPrivateBathroom.stages.extremely_impressive_bathroom.label>salle de bain extrêmement impressionnante</UsedPrivateBathroom.stages.extremely_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.extremely_impressive_bathroom.description>Ma salle de bain est extrêmement impressionnante. C'est le meilleur endroit du monde !</UsedPrivateBathroom.stages.extremely_impressive_bathroom.description>
 
-  <UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.label>Salle de bain très impressionnant</UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.label>
-  <UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.description>Ma salle de bain est très impressionnante. C'est le meilleur endroit au monde!</UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.description>
+  <UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.label>salle de bain incroyablement impressionnante</UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.description>Ma salle de bain est incroyablement impressionnante. C'est le meilleur endroit du monde !</UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.description>
 
-  <UsedPrivateBathroom.stages.wondrously_impressive_bathroom.label>Une salle de bain incroyablement impressionnante</UsedPrivateBathroom.stages.wondrously_impressive_bathroom.label>
-  <UsedPrivateBathroom.stages.wondrously_impressive_bathroom.description>Ma salle de bain est très impressionnante. C'est le meilleur endroit au monde!</UsedPrivateBathroom.stages.wondrously_impressive_bathroom.description>
+  <UsedPrivateBathroom.stages.wondrously_impressive_bathroom.label>salle de bain merveilleusement impressionnante</UsedPrivateBathroom.stages.wondrously_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.wondrously_impressive_bathroom.description>Ma salle de bain est le plus bel endroit que l'on puisse imaginer. C'est merveilleux.</UsedPrivateBathroom.stages.wondrously_impressive_bathroom.description>
   
-  <UsedPrivateBathroom.stages.decent_bathroom.label>Salle de bain décente</UsedPrivateBathroom.stages.decent_bathroom.label>
-  <UsedPrivateBathroom.stages.decent_bathroom.description>Ma salle de bain est vraiment interessante. J'aime ça.</UsedPrivateBathroom.stages.decent_bathroom.description>
+  <UsedPrivateBathroom.stages.decent_bathroom.label>salle de bain décente</UsedPrivateBathroom.stages.decent_bathroom.label>
+  <UsedPrivateBathroom.stages.decent_bathroom.description>Ma salle de bain est très intéressante. Elle me plaît.</UsedPrivateBathroom.stages.decent_bathroom.description>
 
+  <DrankCleanWater.stages.refreshed.label>eau rafraîchissante</DrankCleanWater.stages.refreshed.label>
+  <DrankCleanWater.stages.refreshed.description>J'ai bu une eau propre et rafraîchissante.</DrankCleanWater.stages.refreshed.description>
+  <DrankDirtyWater.stages.drank_filthy_water.label>eau sale bue</DrankDirtyWater.stages.drank_filthy_water.label>
+  <DrankDirtyWater.stages.drank_filthy_water.description>J'ai bu une bouteille d'eau contaminée.</DrankDirtyWater.stages.drank_filthy_water.description>
+  <DrankUrine.stages.drank_urine.label>urine bue</DrankUrine.stages.drank_urine.label>
+  <DrankUrine.stages.drank_urine.description>J'ai bu ma propre urine.</DrankUrine.stages.drank_urine.description>
+  <HotShower.stages.hot_shower.label>douche chaude</HotShower.stages.hot_shower.label>
+  <HotShower.stages.hot_shower.description>J'ai pris une bonne douche chaude.</HotShower.stages.hot_shower.description>
+  <HeatedPool.stages.heated_pool.label>piscine chauffée</HeatedPool.stages.heated_pool.label>
+  <HeatedPool.stages.heated_pool.description>La piscine chauffée était très relaxante.</HeatedPool.stages.heated_pool.description>
+  <HotBath.stages.hot_bath.label>bain chaud</HotBath.stages.hot_bath.label>
+  <HotBath.stages.hot_bath.description>J'ai pris un bon bain chaud.</HotBath.stages.hot_bath.description>
+  <ColdBath.stages.cold_bath.label>bain froid</ColdBath.stages.cold_bath.label>
+  <ColdBath.stages.cold_bath.description>J'ai pris un bon bain froid rafraîchissant.</ColdBath.stages.cold_bath.description>
+  <ColdShower.stages.cold_shower.label>douche froide</ColdShower.stages.cold_shower.label>
+  <ColdShower.stages.cold_shower.description>J'ai pris une bonne douche froide rafraîchissante.</ColdShower.stages.cold_shower.description>
+  <ColdWater.stages.cold_water.label>eau froide</ColdWater.stages.cold_water.label>
+  <ColdWater.stages.cold_water.description>Il n'y avait pas d'eau chaude !</ColdWater.stages.cold_water.description>
+  <tookDump.stages.relieved_myself.label>soulagement</tookDump.stages.relieved_myself.label>
+  <tookDump.stages.relieved_myself.description>Aaaah, ça va bien mieux.</tookDump.stages.relieved_myself.description>
+  <openDefecation.stages.open_defecation.label>défécation en plein air</openDefecation.stages.open_defecation.label>
+  <openDefecation.stages.open_defecation.description>J'ai dû faire mes besoins dehors, à la vue de tous.</openDefecation.stages.open_defecation.description>
 </LanguageData>
