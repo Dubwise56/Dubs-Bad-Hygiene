@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: germaphobe -->
+  <Hygienic.degreeDatas.germaphobe.label>bakteriyofobik</Hygienic.degreeDatas.germaphobe.label>
+  <!-- EN: [PAWN_nameDef] is obsessed with germs and will wash much more frequently than normal. -->
+  <Hygienic.degreeDatas.germaphobe.description>[PAWN_nameDef], bakterilere takıntılı ve normalden çok daha sık yıkanacaktır.</Hygienic.degreeDatas.germaphobe.description>
+  <!-- EN: hygienic -->
+  <Hygienic.degreeDatas.hygienic.label>hijyenik</Hygienic.degreeDatas.hygienic.label>
+  <!-- EN: [PAWN_nameDef] is very hygienic and will wash more frequently. -->
+  <Hygienic.degreeDatas.hygienic.description>[PAWN_nameDef], çok hijyenik ve normalden daha sık yıkanacaktır.</Hygienic.degreeDatas.hygienic.description>
+  <!-- EN: unhygienic -->
+  <Hygienic.degreeDatas.unhygienic.label>kirli</Hygienic.degreeDatas.unhygienic.label>
+  <!-- EN: [PAWN_nameDef] is very unhygienic and will wash less frequently. -->
+  <Hygienic.degreeDatas.unhygienic.description>[PAWN_nameDef], çok kirli ve normalden daha az yıkanacaktır.</Hygienic.degreeDatas.unhygienic.description>
+  <!-- EN: slob -->
+  <Hygienic.degreeDatas.slob.label>pasaklı</Hygienic.degreeDatas.slob.label>
+  <!-- EN: [PAWN_nameDef] has very low standards of cleanliness and will only wash when they absolutely have to. -->
+  <Hygienic.degreeDatas.slob.description>[PAWN_nameDef], çok pasaklı ve yalnızca gerçekten zorunda olduğunda yıkanacaktır.</Hygienic.degreeDatas.slob.description>
+  
+</LanguageData>

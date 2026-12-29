@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Pipes -->
+
+  <sewagePipeStuff.label>Boru</sewagePipeStuff.label>
+  <sewagePipeStuff.description>Tesisat bağlantıları için kullanılan borular.</sewagePipeStuff.description>
+
+  <sewagePipeHidden.label>Boru (gizli)</sewagePipeHidden.label>
+  <sewagePipeHidden.description>Tesisat bağlantıları için kullanılan gizli borular.</sewagePipeHidden.description>
+  
+  <airPipe.label>klima borusu</airPipe.label>
+  <airPipe.description>Klimalar için havalandırma boruları.</airPipe.description>
+
+  <airPipeHidden.label>klima borusu (gizli)</airPipeHidden.label>
+  <airPipeHidden.description>Klimalar için gizli havalandırma boruları.</airPipeHidden.description>
+ 
+</LanguageData>

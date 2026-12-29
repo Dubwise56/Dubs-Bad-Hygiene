@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DBHSwimmingPool.label>Yüzme havuzu</DBHSwimmingPool.label>
+  <DBHSwimmingPool.description>Hidroterapi, rahatlama ve eğlence için kullanılabilecek bir yüzme havuzu. Öncesinde su kuleleriyle doldurulmalı.</DBHSwimmingPool.description>
+
+  <HotTub.label>Jakuzi (standart)</HotTub.label>
+  <HotTub.description>Hidroterapi, rahatlama ve eğlence için jakuzi. İlk kullanımdan önce su kuleleriyle doldurulmalı. Kendi ısıtma sistemine sahiptir ve lağım çıkışına ihtiyacı yoktur.</HotTub.description>
+  
+  <WashingMachine.label>Çamaşır makinesi</WashingMachine.label>
+  <WashingMachine.description>Dönüp duran bir çamaşır makinesi.\n\nKolonistler dönüşünü izleyip meditasyon yapabilir. İlginç!</WashingMachine.description>
+
+</LanguageData>

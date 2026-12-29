@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FilthUrine.label>idrar</FilthUrine.label>
+  <FilthUrine.description>Yerdeki idrar. İğrenç.</FilthUrine.description>
+
+  <FilthFaeces.label>dışkı</FilthFaeces.label>
+  <FilthFaeces.description>Yerdeki dışkı.</FilthFaeces.description>
+  <RawSewage.label>lağım suyu</RawSewage.label>
+
+</LanguageData>

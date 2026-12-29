@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DoBillsBurnPit.label>yakım çukurunda yak</DoBillsBurnPit.label>
+  <DoBillsBurnPit.verb>yak</DoBillsBurnPit.verb>
+  <DoBillsBurnPit.gerund>yakılıyor</DoBillsBurnPit.gerund>
+
+  <RemoveSewage.label>Lağımı kaldır</RemoveSewage.label>
+  <RemoveSewage.verb>Lağımı kaldır</RemoveSewage.verb>
+  <RemoveSewage.gerund>Lağım kaldırılıyor</RemoveSewage.gerund>
+
+  <UnloadComposter.label>kompostörü boşalt</UnloadComposter.label>
+  <UnloadComposter.verb>boşalt</UnloadComposter.verb>
+  <UnloadComposter.gerund>boşaltılıyor</UnloadComposter.gerund>
+
+  <FillComposter.label>kompostörü doldur</FillComposter.label>
+  <FillComposter.verb>doldur</FillComposter.verb>
+  <FillComposter.gerund>dolduruluyor</FillComposter.gerund>
+
+  <emptyLatrine.label>Çukur tuvaleti boşalt</emptyLatrine.label>
+  <emptyLatrine.verb>boşalt</emptyLatrine.verb>
+  <emptyLatrine.gerund>boşaltılıyor</emptyLatrine.gerund>
+
+  <ClearBlockage.label>Tıkanıklığı aç</ClearBlockage.label>
+  <ClearBlockage.verb>Tıkanıklığı aç</ClearBlockage.verb>
+  <ClearBlockage.gerund>açılıyor</ClearBlockage.gerund>
+
+  <washPatient.label>Hastayı yıka</washPatient.label>
+  <washPatient.verb>yıka</washPatient.verb>
+  <washPatient.gerund>yıkanıyor</washPatient.gerund>
+
+  <cleanBedpan.label>lazımlığı kaldır</cleanBedpan.label>
+  <cleanBedpan.verb>kaldır</cleanBedpan.verb>
+  <cleanBedpan.gerund>kaldırılıyor</cleanBedpan.gerund>
+
+  <DocCleanBedpan.label>lazımlığı kaldır</DocCleanBedpan.label>
+  <DocCleanBedpan.verb>kaldır</DocCleanBedpan.verb>
+  <DocCleanBedpan.gerund>kaldırılıyor</DocCleanBedpan.gerund>
+
+  <UnloadWashing.label>çamaşır makinesini boşalt</UnloadWashing.label>
+  <UnloadWashing.gerund>boşaltılıyor</UnloadWashing.gerund>
+  <UnloadWashing.verb>boşalt</UnloadWashing.verb>
+  
+  <LoadWashing.label>çamaşır makinesini doldur</LoadWashing.label>
+  <LoadWashing.gerund>dolduruluyor</LoadWashing.gerund>
+  <LoadWashing.verb>doldur</LoadWashing.verb>
+  
+  <emptySepticTank.label>septik tankı boşalt</emptySepticTank.label>
+  <emptySepticTank.gerund>boşaltılıyor</emptySepticTank.gerund>
+  <emptySepticTank.verb>boşalt</emptySepticTank.verb>
+  
+  <DBHAdministerFluids.label>Serum ver</DBHAdministerFluids.label>
+  <DBHAdministerFluids.gerund>Serum veriliyor</DBHAdministerFluids.gerund>
+  <DBHAdministerFluids.verb>Serum ver</DBHAdministerFluids.verb>
+  
+  <RefillTub.label>leğeni doldur</RefillTub.label>
+  <RefillTub.gerund>leğen dolduruluyor</RefillTub.gerund>
+  <RefillTub.verb>doldur</RefillTub.verb>
+  
+  <TipSewage.label>lağımı boşalt</TipSewage.label>
+  <TipSewage.gerund>lağım boşaltılıyor</TipSewage.gerund>
+  <TipSewage.verb>boşalt</TipSewage.verb>
+  
+</LanguageData>

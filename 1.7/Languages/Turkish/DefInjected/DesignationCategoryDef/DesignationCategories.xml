@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Hygiene.label>Hijyen</Hygiene.label>
+  <Hygiene.description>Kolonistlerin hijyeni için önemli eşyalar.</Hygiene.description>
+  
+  <HygieneMisc.label>Hijyen/Çeşitli</HygieneMisc.label>
+  <HygieneMisc.description>Kolonist hijyeni için diğer eşyalar.</HygieneMisc.description>
+
+</LanguageData>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PublicBathroom.label>Ortak banyo</PublicBathroom.label>
+  <PrivateBathroom.label>Özel banyo</PrivateBathroom.label>
+  <PublicRestroom.label>Ortak tuvalet</PublicRestroom.label>
+
+</LanguageData>

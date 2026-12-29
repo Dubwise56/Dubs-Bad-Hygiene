@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Low Tech Stuff -->
+
+  <PitLatrine.label>çukur tuvalet</PitLatrine.label>
+  <PitLatrine.description>Atıkların dipteki çukurda biriktiği bir çukur tuvalet. Elle boşaltılmalıdır.</PitLatrine.description>
+  
+  <PrimitiveWell.label>ilkel kuyu</PrimitiveWell.label>
+  <PrimitiveWell.description>Leğen doldurmak ve su taşımak için yeraltı suyuna eriş.</PrimitiveWell.description>
+  
+  <WashBucket.label>su kovası</WashBucket.label>
+  <WashBucket.description>Temizlik için en hijyenik yol olmasa da kullanılabilecek bir su kovası.</WashBucket.description>
+
+  <BurnPit.label>yakım çukuru</BurnPit.label>
+  <BurnPit.description>Vücut atıklarını, cesetleri ve istenmeyen her şeyi yakmak için bir çukur. Zararlı etkileri olabilir.</BurnPit.description>
+
+  <ToiletStallDoor.label>kabin kapısı</ToiletStallDoor.label>
+  <ToiletStallDoor.description>İçerideki kişinin dışarıdan gözükmesini engelleyen ince bir kapı. Yeni bir oda oluşturmaz veya ısı yalıtımı sağlamaz. Tıpkı umumi tuvalet kapısı gibi.</ToiletStallDoor.description>
+
+  <LitterBox.label>kum kutusu</LitterBox.label>
+  <LitterBox.description>Küçük hayvanların tüm vücut atıklarını toplamak için bir kutu.</LitterBox.description>
+
+
+  <!-- Basins -->
+  <Fountain.label>çeşme</Fountain.label>
+  <Fountain.description>Yıkanmak ve su içmek için kullanılabilecek bir çeşme.</Fountain.description>
+  
+  <BasinStuff.label>lavabo</BasinStuff.label>
+  <BasinStuff.description>Ellerini yıkamak için kullanabilirsin.\n\nSanki yıkayacaksın da.</BasinStuff.description>
+
+  <KitchenSink.label>mutfak lavabosu</KitchenSink.label>
+  <KitchenSink.description>Bulaşıklar kendi kendini yıkamayacak!\nOdanın temizlik değerini artırır.</KitchenSink.description>
+
+
+  <!-- Toilets -->
+
+  <ToiletStuff.label>tuvalet</ToiletStuff.label>
+  <ToiletStuff.description>Vücut atıklarını toplayan sıhhi tesisat.</ToiletStuff.description>
+
+  <ToiletAdvStuff.label>akıllı tuvalet</ToiletAdvStuff.label>
+  <ToiletAdvStuff.description>Standart bir tuvaletten her sifonda yarı yarıya daha az su kullanır ve otomatik temizlik ile koku giderme gibi pek çok özellik sunar.</ToiletAdvStuff.description>
+
+  <!-- Baths -->
+
+  <BathtubStuff.label>küvet</BathtubStuff.label>
+  <BathtubStuff.description>Yıkanmak uzun sürer ve yüksek miktarda su kullanır, ama çok konforludur. Bitişiğine kamp ateşi koyarak veya sıcak su tankı yardımıyla ısıtılabilir. Lağım bağlantısına ihtiyacı yoktur.</BathtubStuff.description>
+
+  <BathMat.label>banyo paspası</BathMat.label>
+  <BathMat.description>Islaklığı emmesi için küvetin bitişiğine konulabilecek küçük bir paspas.</BathMat.description>
+
+  <!-- Showers -->
+
+  <ShowerStuff.label>duşakabin</ShowerStuff.label>
+  <ShowerStuff.description>Basit bir duşakabin, çalışması için su gerekir. Sıcak su tanklarıyla ısıtılabilir. Lağım bağlantısına ihtiyacı yoktur.</ShowerStuff.description>
+  
+  <ShowerSimple.label>basit duşakabin</ShowerSimple.label>
+  <ShowerSimple.description>Basit bir duşakabin, çalışması için su gerekir. Sıcak su tanklarıyla ısıtılabilir. Lağım bağlantısına ihtiyacı yoktur.</ShowerSimple.description>
+
+  <ShowerAdvStuff.label>akıllı duşakabin</ShowerAdvStuff.label>
+  <ShowerAdvStuff.description>Ağrıyan kasları gevşetmek için birebir, devasa 110 mm 4 jetli bir duş başlığına sahip mükemmel bir duşakabin. Suyu anında kendi başına ısıtır ve iki kat daha hızlı temizler!</ShowerAdvStuff.description>
+
+
+  <!--france guy forgot to add these-->
+  
+  <!-- EN: Water Trough -->
+  <WaterTrough.label>Su yalağı</WaterTrough.label>
+  <!-- EN: Trough of water used by animals, a service box with a ballcock valve automatically refills the water when the level is low, also refills in rain. -->
+  <WaterTrough.description>Hayvanların kullandığı bir su yalağı. yağmur yağdığında ve Şamandıralı valf sayesinde su seviyesi düştüğünde otomatik olarak dolar.</WaterTrough.description>
+
+  <!-- EN: Water Bowl -->
+  <PetWaterBowl.label>Su kabı</PetWaterBowl.label>
+  <!-- EN: Bowl of water used by animals. -->
+  <PetWaterBowl.description>Hayvanların su içmek için kullanabileceği bir su kabı.</PetWaterBowl.description>
+
+  <!-- EN: vacuum toilet -->
+  <ToiletSpacer.label>Vakum tuvaleti</ToiletSpacer.label>
+  <!-- EN: Vacuum toilet that doesn't require water and jettisons all waste into space via sewage dump ports. -->
+  <ToiletSpacer.description>Su gerektirmeyen ve tüm atıkları lağım tahliye portu aracılığıyla uzaya fırlatan bir vakum tuvaleti.</ToiletSpacer.description>
+
+</LanguageData>
