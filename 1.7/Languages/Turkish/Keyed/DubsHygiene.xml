@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+    <dbh.Things>Nesneler:</dbh.Things>
+    <dbh.Terrain>Ortam:</dbh.Terrain>
+    <dbh.Environment>Çevre:</dbh.Environment>
+    <dbh.Pollution>Kirlilik</dbh.Pollution>
+    <dbh.Sewagecontamination>Lağım kirliliği</dbh.Sewagecontamination>
+
+    <!--Construction-->
+    <DesignatorRemovePlumbing>Boruları kaldır</DesignatorRemovePlumbing>
+    <DesignatorRemovePlumbingDesc>Bir boru tipinin bölümlerini yıkım için seçin.</DesignatorRemovePlumbingDesc>
+    <RemoveSewage>Lağım suyunu kaldır</RemoveSewage>
+    <RemoveSewageDesc>Lağım kirliliğini yerden kaldırıp varillere doldur.</RemoveSewageDesc>
+    <RemovePlumbing>Tesisatı kaldır</RemovePlumbing>
+    <RemoveAirCon>Klimayı kaldır</RemoveAirCon>
+
+    <!--Warnings-->
+    <DBH.requiresSaunaRoom>Oda ısıtmak için çok büyük!\nIsıtıcı başına en fazla 50 kare\nDaha fazla sauna kazanı ekle veya odayı küçült</DBH.requiresSaunaRoom>
+    <DBH.HeatedPool>Havuz ısıtıldı</DBH.HeatedPool>
+    <DBH.CantUsePool>Havuzu şu an kullanamazsın:</DBH.CantUsePool>
+    <DBH.PoolRaining>Yağmur yağıyor</DBH.PoolRaining>
+    <DBH.PoolTooCold>Çok soğuk {0}</DBH.PoolTooCold>
+    <DBHPrisonWater>Hapishanenin su kaynağına ihtiyacı var</DBHPrisonWater>
+    <DBHPrisonWaterEx>Bir hapishane hücresinin içme suyuna erişimi yok. Mahkumların suya erişimi olması için en az 1 adet leğen veya lavabo gibi su içme kaynağı inşa et</DBHPrisonWaterEx>
+    <Alert_MissingTower>Eksik su kulesi</Alert_MissingTower>
+    <Alert_MissingTowerDesc>Kuyudan pompalarla çekilen suyun depolanması için su kulesi veya su fıçısı gerekiyor.</Alert_MissingTowerDesc>
+    <Alert_MissingWell>Eksik kuyu</Alert_MissingWell>
+    <Alert_MissingWellDesc>Pompaların suya erişebilmesi için kuyuya ihtiyacı vardır.</Alert_MissingWellDesc>
+    <Alert_MissingPump>Eksik su pompası</Alert_MissingPump>
+    <Alert_MissingPumpDesc>Kuyudan suyu bir su kulesine pompalamak için bir su pompasına ihtiyaç vardır.</Alert_MissingPumpDesc>
+    <DBHFalloutWarning>Radyoaktif serpinti kaynaklı su kirliliği</DBHFalloutWarning>
+    <DBHFalloutWarningEx>Radyoaktif serpintiden 2 gün sonra radyoaktif birikim kuyuya bağlantısı olan tüm su depolama tanklarını kirletecektir\n\nÇok geç olmadan bir su rezervi hazırlayıp valflerle suyun kuyularla bağlantısını kesip suyu kirlenmekten koruyun.\n\nEk olarak derin kuyular kullanarak kirlenmemiş suya erişebilir, veya kirliliği su rezervinden temizleyecek bir su arındırma sistemi kurabilirsin.</DBHFalloutWarningEx>
+
+    <DBHVacuum>Vakumun içinde</DBHVacuum>
+    <LowCoolingCap>Düşük soğutma kapasitesi. Daha fazla dış ünite inşa et.</LowCoolingCap>
+    
+    <NotOwned>Giriş yasak</NotOwned>
+    <GenderRestricted>sadece {0}</GenderRestricted>
+    <PrisonersOnly>Sadece mahkumlar</PrisonersOnly>
+    <BlockedSewage>Bir lağım gideri tıkandı.</BlockedSewage>
+    <BlockedSewageDesc>Gider deliğinin etrafında biriken lağım gideri tıkadı.\n\nDaha fazla gider inşa et veya bir septik tank inşa edip giderlerdeki kullanımı düşür</BlockedSewageDesc>    
+    <LowWaterTemp>Düşük su sıcaklığı</LowWaterTemp>
+    <LowWaterTempDesc>Bu tankın içindeki suyun sıcaklığı çok düşük.\n\nSıcak su kullanmayı bekleyen kolonistler rahatsız olabilir.\n\nIsıtıcıları aç, ısıtma kapasitesini artır veya bir sıcak su tankı daha ekle.</LowWaterTempDesc>    
+    <WellNeedsWater>Yeraltı suyuna erişimi olan bir kareye yerleştirilmeli.</WellNeedsWater>
+    <WellNeedsIce>Yeraltı buz birikintilerine erişimi olan bir kareye yerleştirilmeli.</WellNeedsIce>
+    <AssigningRequiresRoom>Bu tesisat eşyasını yasaklamak için odanın içinde olmalı.</AssigningRequiresRoom>
+    <NoWaterTowers>Su kulesine ihtiyaç var</NoWaterTowers>
+    <AssigningRequiresBladderNeed>Atama yapabilmek için tuvalet ihtiyacına sahip olmalı, ama {0} tuvalet ihtiyacına sahip değil.</AssigningRequiresBladderNeed>
+    <DBHExtractorFrozen>Ekipman buz tuttu: {0}</DBHExtractorFrozen>
+    <NoCompostingMaterial>Gübre hammaddesi eksik</NoCompostingMaterial>
+    <Nowater>Su kapasitesi yok</Nowater>
+    <Nosewage>Lağım kapasitesi yok</Nosewage>
+    <RequiresPlumbing>Tesisat gerekiyor</RequiresPlumbing>
+    <AccessRestricted>Giriş yasak</AccessRestricted>
+
+    <TooHot>Çok sıcak: x{0}</TooHot>
+    <InRain>Yağmurun altında: x{0}</InRain>
+    <PhysicalActivity>Çaba: x{0}</PhysicalActivity>
+    <FilthyRoom>Oda: x{0}</FilthyRoom>
+    <TotalHygieneStat>Toplam: x{0}</TotalHygieneStat>
+    <DirtyHands>Kirli eller - Hastalık riski</DirtyHands>
+
+    <LetterLabelBlockedDrain>Bir gider tıkandı.</LetterLabelBlockedDrain>
+    <LetterBlockedDrain>Bir gider tıkandı. Bir temizlikçi tıkanıklığı gidermeli.</LetterBlockedDrain>
+
+    <ContaminationAlert>Kirlenmiş su</ContaminationAlert>
+    <ContaminationAlertDesc>Bir kuyu kirli hale geldi.\n\nKirliliğin kaynağı:\n{0}\n\nKuyunun yerini değiştir, kirliliğin sebebini gider veya aynı zamanda kirlenmiş su kulelerini de zaman içinde arındıracak bir su arındırma sistemi ekle.</ContaminationAlertDesc>
+    <ContaminatiedTowerAlert>Kirlenmiş su kulesi</ContaminatiedTowerAlert>
+    <ContaminatiedTowerAlertDesc>Bir su kulesi, kolonistlerine ciddi sağlık riski oluşturacak şekilde kirlendi. Kirliliğin sebebini çöz ve suyu boşalt, veya su arındırma sistemi kur.</ContaminatiedTowerAlertDesc>
+
+    <MessageHygieneDisease>{0}, kötü kişisel hijyen yüzünden {1}'a yakalandı</MessageHygieneDisease>
+    <MessageWaterDisease>{0}, Arıtılmamış su içtiği için {1}'a yakalandı</MessageWaterDisease>
+    <MessageWaterDiseaseContaminated>{0}, kirlenmiş su içtiği için {1}'a yakalandı</MessageWaterDiseaseContaminated>
+
+    <!--Restrictions-->
+    <ChangeGenderRestriction>Cinsiyet kısıtlamasını değiştir</ChangeGenderRestriction>
+    <CommandFixtureSetAsMedicalLabel>medikal</CommandFixtureSetAsMedicalLabel>
+    <CommandFixtureSetAsMedicalDesc>Bunu sadece hastaların kullanımına limitle.</CommandFixtureSetAsMedicalDesc>
+    <PatientsOnly>Sadece hastalar</PatientsOnly>
+    <AttackHelicopter>Atak helikopteri</AttackHelicopter>
+    <Unisex>Cinsiyetsiz</Unisex>
+    <ConnectFixturesToBed>Yatağa bağla</ConnectFixturesToBed>
+    <ConnectFixturesToBedDesc>Tesisatı yakındaki yataklara bağlayıp sahipliği aktar. Shift'e basılı tutarak birden fazla yatağa aktar</ConnectFixturesToBedDesc>
+    <CancelConnectFixturesToBed>Yatak bağını kes</CancelConnectFixturesToBed>
+    <CancelConnectFixturesToBedDesc>Yataklarla olan bağı kes</CancelConnectFixturesToBedDesc>
+    <dbh.Animalsonly>Sadece hayvanlar</dbh.Animalsonly>
+    <ChangeOccupancyRestriction>Doluluk Kontrolü</ChangeOccupancyRestriction>
+    <ChangeOccupancyRestrictionDesc>Kolonistler içeri girmeden önce dolu mu diye kontrol etmeli mi. İçeride biri varken başka birinin girmesini engeller</ChangeOccupancyRestrictionDesc>
+    <dbh.AllowColonists>Kolonistler</dbh.AllowColonists>
+    <dbh.AllowSlaves>Köleler</dbh.AllowSlaves>
+    <dbh.AllowGuests>Misafirler</dbh.AllowGuests>
+    <dbh.NoColonists>Kolonistlere yasak</dbh.NoColonists>
+    <dbh.NoSlaves>Kölelere yasak</dbh.NoSlaves>
+    <dbh.NoGuests>Misafirlere yasak</dbh.NoGuests>
+
+    <!--Heating-->
+    <WaterTemp>Su sıcaklığı: {0}</WaterTemp>
+    <ConnectedHeatingCapacity>Aktif talep/kapasite: {0} / {1} U ({2})</ConnectedHeatingCapacity>
+    <ConnectedCoolingCapacity>Aktif talep/kapasite: {0} / {1} U ({2})</ConnectedCoolingCapacity>
+    <HeatingUnits>Isı kullanımı: {0} U</HeatingUnits>
+    <CoolingUnits>Soğutma kullanımı: {0} U</CoolingUnits>
+    <HeatingMode>Isıtma birimi/güç: {0} U / {1} W</HeatingMode>
+    <CoolingMode>Soğutma birimi/güç: {0} U / {1} W</CoolingMode>
+    <AirconLoad>Kompresör yükü: {0}</AirconLoad>
+    <CoolingEfficiencyGood>Verimlilik: {0}</CoolingEfficiencyGood>
+    <CoolingEfficiencyBad>Verimlilik: {0} (aşırı ısınıyor)</CoolingEfficiencyBad>
+    <TargetTemp>Minimum sıcaklık: {0}</TargetTemp>
+    <LowerPower>Gücü azalt</LowerPower>
+    <LowerPowerDesc>Isıtma kapasitesini azalt.</LowerPowerDesc>
+    <RaisePower>Gücü artır</RaisePower>
+    <RaisePowerDesc>Isıtma kapasitesini artır.</RaisePowerDesc>
+    <HotwaterCapacity>Sıcak su kapasitesi: {0}</HotwaterCapacity>
+    <OverrideThermostat>Termostatı ayarla</OverrideThermostat>
+    <OverrideThermostatDesc>Isıtıcıyı durmadan çalışmaya zorla.</OverrideThermostatDesc>
+    <MustPlaceFreezerWithFreeSpaces>Hava çıkışları kapalı olmamalıdır!</MustPlaceFreezerWithFreeSpaces>
+    <SolarEfficiencyCold>Çok soğuk</SolarEfficiencyCold>
+    <SolarEfficiencyRoof>Üstü kapalı</SolarEfficiencyRoof>
+    <SolarEfficiencyGood>Isıtma üniteleri (verimlilik): {0} U ({1})</SolarEfficiencyGood>
+    <RadCurrentCap>Radyatör Sıcaklığı: {0}</RadCurrentCap>
+    <ThermostatSetupWarning>Termostat, sıcak su depoları tarafından geçersiz kılındı. Bağlı tüm sıcak su depolarını termostat moduna al.</ThermostatSetupWarning>
+    <HotWaterTankUseThermostat>Termostat kontrolü</HotWaterTankUseThermostat>
+    <HotWaterTankUseThermostatDesc>Tankın ısısı düşünce kazanları 1 saatliğine aç. Eğer bu ayar kapalıysa kazanlar durmadan çalışacak ve odadaki termostatları görmezden gelecektir.</HotWaterTankUseThermostatDesc>
+    
+
+    <!--Hygiene-->
+    <WashHands>Ellerini yıka</WashHands>
+    <Wash>Yıka</Wash>
+    <UseToilet>Kullan</UseToilet>
+    <SewageUsage>Kullanım = {0}</SewageUsage>
+    <MustBePlumbing>Tesisatla ilgili olmalı</MustBePlumbing>
+    <BlockedDrain>Tıkanmış gider</BlockedDrain>
+    <PlumbOrEmpty>Tuvalete tesisat bağla veya boşalt</PlumbOrEmpty>
+    <WashingMachineSpinning>Çalışıyor...</WashingMachineSpinning>
+    <WashingMachineUnload>Boşalt</WashingMachineUnload>
+    <WashingMachineLoad>Yükle: {0}/{1}</WashingMachineLoad>
+    <NoDirtyClothes>Kirli kıyafet yok</NoDirtyClothes>
+    <WashingNoSpace>Yer yok</WashingNoSpace>
+    <NoUnreservedSource>Mevcut en yüksek kalitede boşta su kaynağı yok.</NoUnreservedSource>
+    <!--Water-->
+    <RaiseFillRate>Akış +50L</RaiseFillRate>
+    <LowerFillRate>Akış -50L</LowerFillRate>
+    <WaterFillRate>Dolum hızı: {0}L/Saat</WaterFillRate>
+    <dbhDrink>İç</dbhDrink>
+    <CommandDesignateOpenCloseValveLabel>Valfi aç/kapat</CommandDesignateOpenCloseValveLabel>
+    <CommandDesignateOpenCloseValveDesc>Valfi aç veya kapat.</CommandDesignateOpenCloseValveDesc>
+    <ValveClosed>Valf kapalı</ValveClosed>
+
+    <PumpCapacity>Pompa kapasitesi: {0} L/gün</PumpCapacity>
+    <GroundCapacity>Yeraltı suyu kapasitesi: {0} L/gün</GroundCapacity>
+    <PipedPumpCapacity>Aktif Pompa/Yeraltı suyu kapasitesi: {0}/{1} L/gün ({2})</PipedPumpCapacity>
+
+    <WaterStorage>Depolanmış su: {0} L</WaterStorage>
+    <TotalWaterStorage>Borulardaki toplam depolanmış su: {0} L</TotalWaterStorage>
+
+    <PollutionLevel>Kirlilik seviyesi: {0}</PollutionLevel>
+
+    <CommandSprinkleDown>Yarıçapı düşür</CommandSprinkleDown>
+    <CommandSprinkleUp>Yarıçapı artır</CommandSprinkleUp>
+    <UntreatedWater>Kalite: Arıtılmamış - Küçük hastalık riski</UntreatedWater>
+    <ContaminatedWater>Kalite: Kirli - Yüksek hastalık riski!</ContaminatedWater>
+    <TreatedWater>Kalite: Arıtılmış - Güvenli</TreatedWater>
+
+    <DrainTank>Tankı boşalt</DrainTank>
+    <DrainTankDesc>Tankı boşalt ve kirliliği yok et.</DrainTankDesc>
+
+    <WaterValueOffset>Su değeri: {1} L için {0}</WaterValueOffset>
+    <HyWater>Su</HyWater>
+
+    <OverlapsWells>{0} kuyu ile çakışıyor</OverlapsWells>
+
+    <TransferStorageTank>Tankı aktar</TransferStorageTank>
+    <TransferStorageTankDesc>Tankın içeriğini başka uygun tanklara aktar</TransferStorageTankDesc>
+
+    <!--Sewage-->
+    <dbh.SewageReadout>lağım {0}</dbh.SewageReadout>
+    <DrainSepticTank>Boşalt</DrainSepticTank>
+    <DrainSepticTankDesc>Lağım çamurunun varillere hangi seviyede boşaltılacağını ayarla. Lağım çamuru taşınabilir, dökülebilir, yakılabilir ya da biyokatıya veya yakıta dönüştürülebilir.</DrainSepticTankDesc>
+    <SewageProcessing>Arıtılıyor: {0} L/gün. Bekletilen: {1} L ({2})</SewageProcessing>
+    <DoNotDrainTank>Boşaltma</DoNotDrainTank>
+    <DrainSepticTankAt>{0} Seviyesinde boşalt</DrainSepticTankAt>
+
+    <PitCapacity>Çukur: {0}</PitCapacity>
+    <PitFull>Çukur doldu, hemen boşalt!</PitFull>
+    <KickOver>Tekmele</KickOver>
+    <KickOverDesc>Lağım dolu varili yere dök.</KickOverDesc>
+
+    <!--Composting-->
+    <ContainsCompost>İçindeki gübre: {0}/{1} L</ContainsCompost>
+    <ContainsFecalSludge>İçindeki lağım çamuru: {0}/{1} varil</ContainsFecalSludge>
+    <Composted>Gübrelendi</Composted>
+    <CompostingProgress>Gübreleme ilerlemesi: {0} ({1})</CompostingProgress>
+    <ComposterOutOfIdealTemperature>İdeal sıcaklıkta değil</ComposterOutOfIdealTemperature>
+    <IdealCompostingTemperature>İdeal gübreleyici sıcaklığı</IdealCompostingTemperature>
+    <GrowingZoneNotAllowed>Tarım alanında ekim devre dışı</GrowingZoneNotAllowed>
+    <NoFertilizerFound>Gübre bulunamadı</NoFertilizerFound>
+    <AreaPlaceFertilizer>Gübreleme alanı</AreaPlaceFertilizer>
+    <AreaPlaceFertilizerDesc>Biyokatı ile gübrelenecek alanı belirle.</AreaPlaceFertilizerDesc>
+    <DBH.FertilizeZone>Gübrele (Bad Hygiene)</DBH.FertilizeZone>
+    <DBH.FertilizeZoneDesc>Bad Hygiene: Çiftçiler, gübreleme alanında olduğu gibi tüm bu ekim alanına biyokatı serper. Alanın sadece bir kısmını gübrelemek için bunun yerine gübreleme alanını kullan.</DBH.FertilizeZoneDesc>
+    <AddFertilizerArea>Bölge ekle</AddFertilizerArea>
+    <RemoveFertilizerArea>Bölge çıkar</RemoveFertilizerArea>
+
+    <!--Mod Options-->
+    <dbh.DrinkPackSearchRange>İçecek arama menzili: {0}</dbh.DrinkPackSearchRange>
+    <dbh.DrinksToPack>İçecek paketleme: arama menzili {0}, taşınacak içecek {1}</dbh.DrinksToPack>
+    <dbh.restartconfirm>Yeniden başlat</dbh.restartconfirm>
+    <dbh.restartlater>Daha sonra</dbh.restartlater>
+    <dbh.PriorityIndoorCleaning>İçerideki temizliğe öncelik ver</dbh.PriorityIndoorCleaning>
+    <dbh.PriorityIndoorCleaningTip>Önce içeriyi temizlemek için daha yüksek öncelikli bir temizlik işini etkinleştirir</dbh.PriorityIndoorCleaningTip>
+    
+    <dbh.ModRemove>Mod kaldırma yardımcısı</dbh.ModRemove>
+    <dbh.ModRemoveDesc>Adımlar:\n\n1: Onaylaya bastıktan sonra oyunu hemen kaydet\n2: Ana menüye dön ve modu devre dışı bırakıp oyunu yeniden başlat\n3: Kayıt dosyanı yükle, uyarıları görmezden gel ve tekrar kaydet\nOyunu bir kez daha Yükle ve artık eksik bad hygiene tanımları ve sınıflarına ait uyarılar olmaması lazım!</dbh.ModRemoveDesc>
+
+    <PetsGetThirst>Hayvanların su ihtiyacı</PetsGetThirst>
+    <PetsGetThirstTip>Hayvanlar su ihtiyacına sahip olur.</PetsGetThirstTip>
+    <ChildrenGetThirst>Çocukların su ihtiyacı</ChildrenGetThirst>
+    <ChildrenGetThirstTip>Çocuklar su ihtiyacına sahip olur. Bebekler asla susamaz.</ChildrenGetThirstTip>
+    <fixtureQualityRequiresRestart>Kalite ve sanat bileşenlerini geri eklemek için yeniden başlatma gerekiyor.\n\nŞimdi yeniden başlatılsın mı?</fixtureQualityRequiresRestart>
+    <fixtureQuality>Tesisat kalitesi ve sanat</fixtureQuality>
+    <fixtureQualityTip>Tuvalet gibi tesisat eşyaları için kalite ve sanat bileşenlerini etkinleştirir.</fixtureQualityTip>
+    <QuitToMenuToChange>Değiştirmek için ana menüye dön.</QuitToMenuToChange>
+    <RimefellerLink>Rimefeller bağlantısı</RimefellerLink>
+    <RimefellerLinkTip>Rimefeller'daki parçalayıcı ve rafinerilerde su kullanımını etkinleştirir.</RimefellerLinkTip>
+    <RimatomicsLink>Rimatomics bağlantısı</RimatomicsLink>
+    <RimatomicsLinkTip>Rimatomics'teki soğutma kulelerinde su kullanımını etkinleştirir.</RimatomicsLinkTip>
+    <OverrideNeedSettingsTip>Vücut tipine, ırka, sağlık durumuna, gene veya özelliğe göre ihtiyaçları manuel olarak devre dışı bırak.</OverrideNeedSettingsTip>
+    <OverrideNeedsSettings>İhtiyaç filtresi</OverrideNeedsSettings>
+    <Disablebladderneed>Tuvalet ihtiyacını devre dışı bırak</Disablebladderneed>
+    <Disablehygieneneed>Hijyen ihtiyacını devre dışı bırak</Disablehygieneneed>
+    <DisableNeedsLabel>İhtiyaçlar</DisableNeedsLabel>
+    <NeedCheckboxTip>Etkinleştirmek için tikle</NeedCheckboxTip>
+    <PrisonersGetNeeds>Mahkumlar</PrisonersGetNeeds>
+    <PrisonersGetNeedsTip>Mahkumların ihtiyaçları olmalıysa etkinleştir</PrisonersGetNeedsTip>
+    <ChildrenGetNeeds>Çocuklar</ChildrenGetNeeds>
+    <ChildrenGetNeedsTip>Çocukların ihtiyaçları olmalıysa etkinleştir. Bebeklerin tuvalet ihtiyacı asla olmaz.</ChildrenGetNeedsTip>
+    <HospitalityGuestsGetNeeds>Misafirler</HospitalityGuestsGetNeeds>
+    <HospitalityGuestsGetNeedsTip>Misafirlerin ihtiyaçları olmalıysa etkinleştir</HospitalityGuestsGetNeedsTip>
+    <PrivacyChecks>Mahremiyet</PrivacyChecks>
+    <PrivacyChecksTip>Kolonistler tuvaletlerini yaparken veya duş alırken mahremiyetlerini önemsemeli.</PrivacyChecksTip>
+    <CoolingEfficiency>Soğutma verimliliği</CoolingEfficiency>
+    <CoolingEfficiencyTip>Yüksek sıcaklıklar soğutma verimliliğini, standart klimalar gibi etkilemeliyse etkinleştir</CoolingEfficiencyTip>
+    <RainIrrigation>Yağmur fıskiyeleri</RainIrrigation>
+    <RainIrrigationTip>Yağmur, fıskiyelerin verdiği efekti vermeli. Oyun performansını etkileyebilir.</RainIrrigationTip>
+    <DisableNeeds>İhtiyaçları ayarla</DisableNeeds>
+    <DisableNeedsTip>İhtiyaçları tümüyle devre dışı bırak. Diğer ayarları etkisizleştirir.</DisableNeedsTip>
+    <AllowModdedDrinks>Modlanmış içeceklere izin ver.</AllowModdedDrinks>
+    <AllowModdedDrinksTip>Kolonistler diğer modlarla gelen içecekleri içebilir ve paketleyebilir. VGP ve RimCuisine içecekleri varsayılan olarak kullanılabilir, diğer modlar ise tanımlara eklenti gerektirir.</AllowModdedDrinksTip>
+    <AllowDrinkPacking>Su şişelerini paketle</AllowDrinkPacking>
+    <AllowDrinkPackingTip>Kolonistler otomatik olarak su şişelerini, fırsatları olunca envanterlerine paketlerler.\n\nBazı modlarla çalışmayabilir. CE için manuel olarak dizilimini su şişelerini kapsayacak şekilde ayarlaman gerekir aksi takdirde onları sürekli düşürecekler.</AllowDrinkPackingTip>
+    <NeedsFilter>İhtiyaç filtresi</NeedsFilter>
+    <MainFeatures>Ana özellikler</MainFeatures>
+    <ExperimentalFeatures>Deneysel özellikler</ExperimentalFeatures>
+    <PetsGetBladder>Evcil hayvan tuvalet ihtiyacı</PetsGetBladder>
+    <PetsGetBladderTip>Evcil hayvanlarınız için tuvalet ihtiyacını etkinleştirin. Aynı zamanda onlar kum kapları ekler.</PetsGetBladderTip>
+    <WildAnimalsGetBladder>Vahşi hayvan tuvalet ihtiyacı</WildAnimalsGetBladder>
+    <WildAnimalsGetBladderTip>Tüm vahşi hayvanlar için tuvalet ihtiyacını etkinleştirin. Etraf ~biraz~ kirlenebilir.</WildAnimalsGetBladderTip>
+    <ThirstNeed>Su içme ihtiyacı</ThirstNeed>
+    <ThirstNeedTip>Tuvalet ihtiyacı olan tüm kolonistler için su ihtiyacını etkinleştirir. Su şişeleri ve çeşmeler ekler. Yeniden başlatma gerektirir.</ThirstNeedTip>
+    <FertilizerVisible>Gübreler görünür</FertilizerVisible>
+    <FertilizerVisibleTip>Eğer gübreler görünür olmalıysa etkinleştir</FertilizerVisibleTip>
+    <AllowNonHuman>İnsan olmayan kolonistler</AllowNonHuman>
+    <AllowNonHumanTip>İnsan olmayan kolonistlerdeki ihtiyaçları etkinleştirir. Spesifik canlıları ihtiyaç filtresinden devre dışı bırakabilirsin.</AllowNonHumanTip>
+    <dbh.ExtraFeatures>Ek ayarlar</dbh.ExtraFeatures>
+    <DBHLiteMode>Lite mod (Modu basitleştirir)</DBHLiteMode>
+    <DBHLiteModeTip>Modu daha basit bir moda sokar ve boruları, su ve lağım yönetimini, ve hijyen ile su ihtiyacıyla doğrudan bağlantılı olmayan yapıları kaldırır.\n\nBu birçok tanımın yüklenmesini engeller ve yeniden başlatmayı gerektirir\n\nEğer aktif hijyen yapılarına sahip bir kaydı yüklemeye çalışıyorsan ayarı açtıktan sonra kaydedip tekrar yüklemen gerekebilir</DBHLiteModeTip> 
+    <LiteRequiresRestart>Lite modu etkinleştirmek için yeniden başlatmalısın\n\nEğer aktif hijyen yapılarına sahip bir kaydı yüklemeye çalışıyorsan, hata mesajlarını temizlemek için ayarı açtıktan sonra kaydedip tekrar yüklemelisin</LiteRequiresRestart>
+    <PassiveWaterCoolersLink>Pasif soğutucular su kullanır</PassiveWaterCoolersLink>
+    <PassiveWaterCoolersLinkTip>Pasif soğutucular, leğenlere benzer şekilde odun yakıtı ihtiyaçları kaldırılır ve yerine suyla doldurulur</PassiveWaterCoolersLinkTip>
+    <sos2int>SoS2 entegrasyonu</sos2int>
+    <sos2intTip>Destek ünitesine su ve lağım yönetimi, geminin yapısına ise borular ekler.</sos2intTip>
+    
+    <StockpileWater>Su stoğu x{0}</StockpileWater>
+    <HygieneWiki>Bad Hygiene Wiki</HygieneWiki>
+    <HygieneWikiDesc>Bad Hygiene Wiki'sine git.</HygieneWikiDesc>
+    <SurvivalMode>Hayatta kalma modu</SurvivalMode>
+    <SurvivalModeTip>Varsayılan sığ su ağı oluşumunu çok küçük parçalarla sınırlar. Arazi şekilleri artık su üretmez ve yüzey sularının etrafındaki yarıçap küçültülür.\n\nYeni oyun başlatmaya gerek yoktur, mevcut kayıtlarla çalışır.</SurvivalModeTip>
+
+    <HydroponicsLink>Hidroponikler</HydroponicsLink>
+    <HydroponicsLinkTip>Hidroponikler gibi elektrikle çalışan bitki büyütme yapılarının borularla doldurulan su tanklarına ihtiyacı olur. Bitkiler artık elektrik kesintisinden değil, su kesintisinden ölürler ama su tankları sadece yapıya güç verildiğinde dolar.</HydroponicsLinkTip>
+    <ThirstRequiresRestart>Susuzlukla ilgili ayarları değiştirmek için yeniden başlatmak gerekir\n\nYeniden başlatılsın mı?</ThirstRequiresRestart>
+
+    <DBH.NeedsSurfaceWater>Taze yüzey suyuna erişimi olmalı: göl, nehir veya bataklık.</DBH.NeedsSurfaceWater>
+    <DBH.SurfaceWaterCells>Yüzey suyu kareleri: nehir {0}, göl {1}, bataklık {2}</DBH.SurfaceWaterCells>
+    <DBH.SurfaceWaterStagnant>Durgun bataklık suyu: Filtrelenmezse su kaynağını kirletir.</DBH.SurfaceWaterStagnant>
+</LanguageData>

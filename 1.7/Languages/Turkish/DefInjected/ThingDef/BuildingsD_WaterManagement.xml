@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Sewage Systems -->
+  
+  <WaterButt.label>Su fıçısı</WaterButt.label>
+  <WaterButt.description>Tesisat sistemlerinde kullanmak üzere su depolar. Eğer içindeki su kirlenirse tank boşaltılmalıdır.</WaterButt.description>
+  
+  <WaterTowerS.label>Su kulesi</WaterTowerS.label>
+  <WaterTowerS.description>Tesisat sistemlerinde kullanmak üzere su depolar. Eğer içindeki su kirlenirse tank boşaltılmalıdır.</WaterTowerS.description>
+
+  <WaterTowerL.label>Devasa su kulesi</WaterTowerL.label>
+  <WaterTowerL.description>Tesisat sistemlerinde kullanmak üzere su depolar. Eğer içindeki su kirlenirse tank boşaltılmalıdır.</WaterTowerL.description>
+
+  <SewageOutlet.label>Lağım gideri</SewageOutlet.label>
+  <SewageOutlet.description>Herhangi bir yere yerleştirilebilir. Giderden çıkan lağım yere veya suya karışır. Kirlilik ise zamanla dağılır. Çevredeki ağaçlar ve yağmurlar süreci hızlandırır.</SewageOutlet.description>
+
+  <SewageTreatment.label>Lağım arıtımı</SewageTreatment.label>
+  <SewageTreatment.description>Lağımı zaman içinde yavaşça temizler ve arındırır. Lağım önce arıtım tesisine aktarılır ve orada %90'ı yok edilir. Kalan %10 ise lağım giderine geri gönderilir. Kapasite dolduğunda ise artan lağım doğrudan giderlere, arıtılmadan aktarılır.</SewageTreatment.description>
+
+  <SewageSepticTank.label>Septik tank</SewageSepticTank.label>
+  <SewageSepticTank.description>Lağımı zaman içinde yavaşça temizler. Lağım önce septik tanka aktarılır. Kapasite dolduğunda ise artan lağım doğrudan giderlere aktarılır.</SewageSepticTank.description>
+
+  <WaterTreatment.label>Su arındırma tesisi</WaterTreatment.label>
+  <WaterTreatment.description>Bakterilerin %99,99'unu yok eder! Depolama kulelerinde ve kullanımdaki suyu filtreler ve hastalıklara yakalanma riskini ortadan kaldırır.</WaterTreatment.description>
+
+  <ElectricPump.label>Elektrikli pompa</ElectricPump.label>
+  <ElectricPump.description>Suyu kuyulardan su kulelerine pompalar.\n\nPompalama kapasitesi: 1500 L/gün</ElectricPump.description>
+
+  <WindPump.label>Rüzgar pompası</WindPump.label>
+  <WindPump.description>Rüzgarla çalışan bir pompa.\n\nSuyu kuyulardan su kulelerine pompalar\n\nPompalama kapasitesi: 3000 L/gün.</WindPump.description>
+
+  <WindPumpStuffed.label>Rüzgar pompası</WindPumpStuffed.label>
+  <WindPumpStuffed.description>Suyu kuyulardan su kulelerine pompalar\n\nPompalama kapasitesi: 3000 L/gün.</WindPumpStuffed.description>
+
+  <PumpingStation.label>Pompalama istasyonu</PumpingStation.label>
+  <PumpingStation.description>Suyu kuyulardan su kulelerine pompalar.\n\nPompalama kapasitesi: 10000 L/gün.</PumpingStation.description>
+ 
+  <WaterWellInlet.label>Kuyu</WaterWellInlet.label>
+  <WaterWellInlet.description>Kuyu, yer altındaki suyu çıkarmaya yarayan bir yapıdır. Çevrede bulunan lağım ve diğer kirlilik kaynakları suyun kirlenmesine sebep olabilir.</WaterWellInlet.description>
+
+  <DeepWaterWellInlet.label>Derin kuyu</DeepWaterWellInlet.label>
+  <DeepWaterWellInlet.description>Kuyu, yer altındaki suyu çıkarmaya yarayan bir yapıdır. Çevrede bulunan lağım ve diğer kirlilik kaynakları suyun kirlenmesine sebep olabilir.\n\nDaha derindeki su rezervlerine ulaşır.</DeepWaterWellInlet.description>
+
+  <SurfaceWaterInlet.label>Yüzey suyu borusu</SurfaceWaterInlet.label>
+  <SurfaceWaterInlet.description>Suyun içine yerleştirilip kuyu gibi suyu çekebilen bir boru. En çok suyu nehirler verir; ardından göller ve en az suyu veren bataklıklar gelir. Bataklıklardan çekilen durgun su pompalandığı depoyu kirletir. Deniz suyu kullanılamaz. Gravgemilere takılıp su kıyısına iniş yapıldığında kullanılmaya devam edebilir.</SurfaceWaterInlet.description>
+
+  <SewageDumpPort.label>Lağım tahliye portu</SewageDumpPort.label>
+  <SewageDumpPort.description>Uzay araçlarında kullanılmak üzere vakum yalıtımlı bir lağım tahliye portu. Vakum tuvaletine bağlandığında atıkları güvenli bir şekilde uzay boşluğuna fırlatır.\nBir grav geminin dış duvarına monte edilmelidir.</SewageDumpPort.description>
+
+  <!-- EN: cryogenic extraction node -->
+  <CryogenicExtractionNode.label>Kriyojenik çıkarma ünitesi</CryogenicExtractionNode.label>
+  <!-- EN: Extracts and sublimates volatile ices trapped beneath asteroid regolith. It produces usable water and generates substantial heat—handle with care when operating in enclosed environments. -->
+  <CryogenicExtractionNode.description>Asteroit regolitinin altında sıkışmış uçucu buzları çıkarır ve süblimleştirir. Kullanılabilir su üretir ve ciddi miktarda ısı açığa çıkarır. Kapalı ortamlarda çalıştırırken dikkatli olun.</CryogenicExtractionNode.description>
+
+  <!-- EN: water recovery system -->
+  <SpacerWaterRecoverySystem.label>Su geri kazanım sistemi</SpacerWaterRecoverySystem.label>
+  <!-- EN: A compact high-efficiency recycling node that recovers and reuses water from showers and sinks. -->
+  <SpacerWaterRecoverySystem.description>Duşlardan ve lavabolardan gelen suyu geri kazanıp yeniden kullanan kompakt ve yüksek verimli bir geri dönüşüm ünitesi.</SpacerWaterRecoverySystem.description>
+
+  <!-- EN: water tank -->
+  <WaterTankSmall.label>Su tankı</WaterTankSmall.label>
+  <!-- EN: Stores water for use by plumbed fixtures. The water must be drained if it becomes contaminated. Capacity: 2000. -->
+  <WaterTankSmall.description>Tesisat sistemlerinde kullanmak üzere su depolar. Eğer içindeki su kirlenirse tank boşaltılmalıdır. Kapasite: 2000.</WaterTankSmall.description>
+</LanguageData>

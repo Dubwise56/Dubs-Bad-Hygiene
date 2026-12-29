@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Washing.label>yıkama</Washing.label>
+  <Washing.labelNoun>yıkama</Washing.labelNoun>
+  <Washing.description>Yıkanmak, hastalıkların bulaşma riskini en aza indirir.</Washing.description>  
+
+  <BadHygiene.label>Kötü hijyen</BadHygiene.label>
+  <BadHygiene.description>Kötü hijyen, hastalık riskini arttırır ve sosyal iletişimleri kötü etkiler.</BadHygiene.description>
+  <BadHygiene.stages.moderate.label>orta</BadHygiene.stages.moderate.label>
+  <BadHygiene.stages.severe.label>aşkın</BadHygiene.stages.severe.label>
+  <BadHygiene.stages.extreme.label>iğrenç</BadHygiene.stages.extreme.label>
+
+  <Diarrhea.label>İshal</Diarrhea.label>
+  <Diarrhea.stages.recovering.label>iyileşiyor</Diarrhea.stages.recovering.label>
+  <Diarrhea.description>İshal, dışkının sulu ve gevşek olmasıdır..</Diarrhea.description>
+  <Diarrhea.stages.1.label>Minör</Diarrhea.stages.1.label>
+  <Diarrhea.stages.2.label>Majör</Diarrhea.stages.2.label>
+
+  <Dysentery.label>Dizanteri</Dysentery.label>
+  <Dysentery.description>Dizanteri, kanlı ishale sebep olan bir tür mide ve bağırsak iltihabıdır.</Dysentery.description>
+  <Dysentery.stages.0.label>orta (gizli)</Dysentery.stages.0.label>
+  <Diarrhea.stages.1.label>aşkın</Diarrhea.stages.1.label>
+  <Diarrhea.stages.2.label>iğrenç</Diarrhea.stages.2.label>
+  
+  <Cholera.label>cholera</Cholera.label>
+  <Cholera.description>Kolera, şiddetli sulu ishale neden olan ve tedavi edilmezse dehidrasyona (sıvı kaybına) ve hatta ölüme yol açabilen bulaşıcı bir hastalıktır.</Cholera.description>
+  <Cholera.stages.0.label>Minör</Cholera.stages.0.label>
+  <Cholera.stages.1.label>Majör</Cholera.stages.1.label>
+  <Cholera.stages.2.label>Aşkın</Cholera.stages.2.label>
+  <Cholera.stages.3.label>Kritik</Cholera.stages.3.label>
+
+  <DBHDehydration.label>dehidrasyon</DBHDehydration.label>
+  <DBHDehydration.stages.trivial.label>başlangıç</DBHDehydration.stages.trivial.label>
+  <DBHDehydration.stages.minor.label>hafif</DBHDehydration.stages.minor.label>
+  <DBHDehydration.stages.moderate.label>orta</DBHDehydration.stages.moderate.label>
+  <DBHDehydration.stages.severe.label>aşkın</DBHDehydration.stages.severe.label>
+  <DBHDehydration.stages.extreme.label>kritik</DBHDehydration.stages.extreme.label>
+  <DBHDehydration.description>Dehidrasyon, Vücutta çoğunlukla sıvı olmak üzere ciddi sıvı kaybında meydana gelen bir durumdur. Girenden çok çıkan olması olarak da bilinir.</DBHDehydration.description>
+
+</LanguageData>

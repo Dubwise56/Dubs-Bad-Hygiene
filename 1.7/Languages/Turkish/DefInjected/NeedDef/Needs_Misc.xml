@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bladder.label>Tuvalet ihtiyacı</Bladder.label>
+  <Bladder.description>Hastalıklardan kaçınmak için atıklardan kurtulmak veya arıtmak ve lağımın su kaynağına karışmasını engellemek iyi bir hijyen seviyesi korumada önemlidir.\n\nMod ayarı:</Bladder.description>
+
+  <Hygiene.label>Hijyen</Hygiene.label>
+  <Hygiene.description>İyi bir kişisel hijyen, hastalıklardan kaçınmak ve kolonisti mutlu ve sağlıklı tutmak için önemlidir.\n\nMod ayarı:</Hygiene.description>
+
+  <DBHThirst.label>Susuzluk</DBHThirst.label>
+  <DBHThirst.description>Su, günlük hayatta pek çok fizyolojik süreç için gereklidir. Sıfıra ulaştığında, canlı dehidrasyondan yavaşça ölür.\n\nMod ayarı:</DBHThirst.description>
+
+</LanguageData>

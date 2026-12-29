@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Heating -->
+
+  <Thermostat.label>Termostat</Thermostat.label>
+  <Thermostat.description>Elektrikli ve yakıtlı kazanları kontrol etmek için birden fazlası takılabilir. Standart borularla bağlanır.</Thermostat.description>
+
+  <LogBoiler.label>Odun yakıtlı kazan</LogBoiler.label>
+  <LogBoiler.description>Radyatörler ve sıcak su tankları için 2000 ısıtma ünitesi üretir.\nYakıt olarak oduna ihtiyaç duyar.</LogBoiler.description>
+
+  <ElectricBoiler.label>Elektrikli kazan</ElectricBoiler.label>
+  <ElectricBoiler.description>Radyatörler ve sıcak su tankları için değişken miktarda ısıtma ünitesi üretir.\nTermostatlarla kontrol edilebilir.</ElectricBoiler.description>
+
+  <GasBoiler.label>Gaz yakıtlı kazan</GasBoiler.label>
+  <GasBoiler.description>Radyatörler ve sıcak su tankları için 2000 ısıtma ünitesi üretir.\nYakıta ihtiyaç duyar.\nTermostatlarla kontrol edilebilir.</GasBoiler.description>
+
+  <SolarHeater.label>Güneş enerjili kazan</SolarHeater.label>
+  <SolarHeater.description>Sıcak su tanklarını ve radyatörleri ısıtmak için gün ışığını kullanır. Işık şiddeti ve ortam ısısına bağlı olarak 0-2000 arası ısıtma ünitesi üretir.</SolarHeater.description>
+
+  <HotWaterTank.label>Sıcak su tankı</HotWaterTank.label>
+  <HotWaterTank.description>Duşlarda ve banyolarda kullanmak üzere sıcak su depolar. Herhangi bir kazana bağlanabilir.</HotWaterTank.description>
+
+  <Radiator.label>Radyatör</Radiator.label>
+  <Radiator.description>Sıcak su kullanarak odayı ısıtır.\n\n100 ısıtma ünitesi kullanır.</Radiator.description>
+
+  <RadiatorStuffed.label>Radyatör</RadiatorStuffed.label>
+  <RadiatorStuffed.description>Sıcak su kullanarak odayı ısıtır.\n\n100 ısıtma ünitesi kullanır.</RadiatorStuffed.description>
+
+  <RadiatorLarge.label>Devasa radyatör</RadiatorLarge.label>
+  <RadiatorLarge.description>Standart bir radyatörden 3 kat daha güçlüdür, büyük odalar için kullanışlıdır.\n\n300 ısıtma ünitesi kullanır.</RadiatorLarge.description>
+
+  <RadiatorTowelRail.label>Havlupan</RadiatorTowelRail.label>
+  <RadiatorTowelRail.description>Banyo için havlu kurutmaya yarayan radyatör.</RadiatorTowelRail.description>
+
+  <!-- COOLING -->
+  
+  <CeilingFan.label>2x2 Tavan vantilatörü</CeilingFan.label>
+  <CeilingFan.description>Havayı sirküle edip odayı soğutur. Dahili bir lambası vardır.</CeilingFan.description>
+  
+  <CeilingFanS.label>1x1 Tavan vantilatörü</CeilingFanS.label>
+  <CeilingFanS.description>Havayı sirküle edip odayı soğutur. Dahili bir lambası vardır.</CeilingFanS.description>
+  
+  <AirConOutdoorUnit.label>Dış klima ünitesi</AirConOutdoorUnit.label>
+  <AirConOutdoorUnit.description>Çok bölmeli klima. Dışarıya yerleştirip iç ünite veya dondurucu ünitesiyle bağla. 500 soğutma ünitesi sağlar bunu ve soğutulmaya ihtiyaç duyan iç üniteler arasında bölüştürülür. Güç kullanımı, soğutmak için gereken eforla orantılıdır.</AirConOutdoorUnit.description>
+  
+  <AirconIndoorUnit.label>İç klima ünitesi</AirconIndoorUnit.label>
+  <AirconIndoorUnit.description>Dış üniteyle bağlanmalıdır.\n\n100 soğutma ünitesi kullanır.</AirconIndoorUnit.description>
+
+  <FreezerUnit.label>Dondurucu ünitesi</FreezerUnit.label>
+  <FreezerUnit.description>Soğuk odalar için dondurucu ünitesi. Dış üniteyle bağlanmalıdır.\n\n300 soğutma ünitesi kullanır.</FreezerUnit.description>
+
+  <LogBoiler.comps.CompBoiler.GizmoLabel>Güç Modu</LogBoiler.comps.CompBoiler.GizmoLabel>
+  <GasBoiler.comps.CompBoiler.GizmoLabel>Güç Modu</GasBoiler.comps.CompBoiler.GizmoLabel>
+  <ElectricBoiler.comps.CompBoiler.GizmoLabel>Güç Modu</ElectricBoiler.comps.CompBoiler.GizmoLabel>
+  <SolarHeater.comps.CompBoilerSolar.GizmoLabel>Güç Modu</SolarHeater.comps.CompBoilerSolar.GizmoLabel>
+  
+  <FireSprinkler.comps.CompUsable.useLabel>Yangın fıskiyesini tetikle</FireSprinkler.comps.CompUsable.useLabel>
+
+</LanguageData>

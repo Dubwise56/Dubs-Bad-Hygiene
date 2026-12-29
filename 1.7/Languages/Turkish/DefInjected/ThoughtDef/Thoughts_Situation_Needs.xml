@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HygieneLevel.stages.0.label>İğrenç</HygieneLevel.stages.0.label>
+  <HygieneLevel.stages.0.description>Kanalizasyonda yüzüyormuş gibi hissediyorum.</HygieneLevel.stages.0.description>
+  <HygieneLevel.stages.1.label>Kirli</HygieneLevel.stages.1.label>
+  <HygieneLevel.stages.1.description>Biraz kirli hissediyorum.</HygieneLevel.stages.1.description>
+  <HygieneLevel.stages.2.label>Temiz</HygieneLevel.stages.2.label>
+  <HygieneLevel.stages.2.description>Temiz ve ferah hissediyorum.</HygieneLevel.stages.2.description>
+  <HygieneLevel.stages.3.label>Cillop gibi</HygieneLevel.stages.3.label>
+  <HygieneLevel.stages.3.description>Tertemiz oldum!</HygieneLevel.stages.3.description>
+
+  <BowelLevel.stages.0.label>Patlamak üzereyim</BowelLevel.stages.0.label>
+  <BowelLevel.stages.0.description>Tuvalete gitmeliyim yoksa patlayacağım!</BowelLevel.stages.0.description>
+  <BowelLevel.stages.1.label>Tuvalete ihtiyacım var</BowelLevel.stages.1.label>
+  <BowelLevel.stages.1.description>Tuvalete gitmeye ihtiyacım var.</BowelLevel.stages.1.description>
+
+</LanguageData>

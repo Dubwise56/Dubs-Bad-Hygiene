@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <DrankCleanWater.stages.0.label>Taze, temiz su içtim</DrankCleanWater.stages.0.label>
+  <DrankCleanWater.stages.0.description>Ferahladım.</DrankCleanWater.stages.0.description>
+
+  <DrankDirtyWater.stages.0.label>Kirli su içtim</DrankDirtyWater.stages.0.label>
+  <DrankDirtyWater.stages.0.description>İğrenç. Kirli su içtim.</DrankDirtyWater.stages.0.description>
+
+  <DrankUrine.stages.Drank_Urine.label>Çiş içtim</DrankUrine.stages.Drank_Urine.label>
+  <DrankUrine.stages.Drank_Urine.description>Öğğ. Bu kötü bir fikirdi.</DrankUrine.stages.Drank_Urine.description>
+
+  <WashPrivacy.stages.embarrassed.label>Rezil oldum</WashPrivacy.stages.embarrassed.label>
+  <WashPrivacy.stages.embarrassed.description>Biri beni duş alırken gördü.</WashPrivacy.stages.embarrassed.description>
+
+  <ToiletPrivacy.stages.embarrassed.label>Rezil oldum</ToiletPrivacy.stages.embarrassed.label>
+  <ToiletPrivacy.stages.embarrassed.description>Tuvaleti kullanırken biri girdi! Kapıyı bile çalmadı.</ToiletPrivacy.stages.embarrassed.description>
+
+  <SoiledSelf.stages.soiled_myself.label>Altıma yaptım</SoiledSelf.stages.soiled_myself.label>
+  <SoiledSelf.stages.soiled_myself.description>Tuvalete yetişemedim ve altıma yaptım.</SoiledSelf.stages.soiled_myself.description>
+
+  <HotShower.stages.Hot_Shower.label>Sıcak duş</HotShower.stages.Hot_Shower.label>
+  <HotShower.stages.Hot_Shower.description>Güzel, sıcak duş aldım.</HotShower.stages.Hot_Shower.description>
+
+  <HotBath.stages.Hot_Bath.label>Sıcak banyo</HotBath.stages.Hot_Bath.label>
+  <HotBath.stages.Hot_Bath.description>Güzel, sıcak bir banyo yaptım.</HotBath.stages.Hot_Bath.description>
+
+  <ColdBath.stages.Cold_Bath.label>Soğuk banyo</ColdBath.stages.Cold_Bath.label>
+  <ColdBath.stages.Cold_Bath.description>Soğuk bir banyo yapıp kendime geldim.</ColdBath.stages.Cold_Bath.description>
+
+  <ColdShower.stages.Cold_Shower.label>Soğuk duş</ColdShower.stages.Cold_Shower.label>
+  <ColdShower.stages.Cold_Shower.description>Soğuk bir duş alıp kendime geldim.</ColdShower.stages.Cold_Shower.description>
+
+  <ColdWater.stages.Cold_Water.label>Soğuk su</ColdWater.stages.Cold_Water.label>
+  <ColdWater.stages.Cold_Water.description>Sıcak su bitmiş!</ColdWater.stages.Cold_Water.description>
+
+  <tookDump.stages.Relieved_myself.label>Rahatladım</tookDump.stages.Relieved_myself.label>
+  <tookDump.stages.Relieved_myself.description>Aahhh. Sonunda.</tookDump.stages.Relieved_myself.description>
+
+  <openDefecation.stages.Open_defecation.label>Dışarıda rahatladım</openDefecation.stages.Open_defecation.label>
+  <openDefecation.stages.Open_defecation.description>Dışarıda açık alanda tuvaletimi yapmak zorunda kaldım.</openDefecation.stages.Open_defecation.description>
+
+  <UsedPrivateBathroom.stages.awful_bathroom.label>İğrenç banyo</UsedPrivateBathroom.stages.awful_bathroom.label>
+  <UsedPrivateBathroom.stages.awful_bathroom.description>Banyom gerçekten berbat.</UsedPrivateBathroom.stages.awful_bathroom.description>
+
+  <UsedPrivateBathroom.stages.slightly_impressive_bathroom.label>Kısmen etkileyici banyo</UsedPrivateBathroom.stages.slightly_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.slightly_impressive_bathroom.description>Banyom iyi.</UsedPrivateBathroom.stages.slightly_impressive_bathroom.description>
+
+  <UsedPrivateBathroom.stages.impressive_bathroom.label>Etkileyici banyo</UsedPrivateBathroom.stages.impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.impressive_bathroom.description>Banyom çok etkileyici. Çok sevdim!</UsedPrivateBathroom.stages.impressive_bathroom.description>
+
+  <UsedPrivateBathroom.stages.very_impressive_bathroom.label>Çok etkileyici banyo</UsedPrivateBathroom.stages.very_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.very_impressive_bathroom.description>Banyom müthiş. Bayıldım!</UsedPrivateBathroom.stages.very_impressive_bathroom.description>
+
+  <UsedPrivateBathroom.stages.extremely_impressive_bathroom.label>Muhteşem banyo</UsedPrivateBathroom.stages.extremely_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.extremely_impressive_bathroom.description>Banyom muhteşem. Buraya bayılıyorum!</UsedPrivateBathroom.stages.extremely_impressive_bathroom.description>
+
+  <UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.label>İnanılmaz banyo</UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.description>Banyom inanılmaz derecede etkileyici. Buraya bayılıyorum!</UsedPrivateBathroom.stages.unbelievably_impressive_bathroom.description>
+
+  <UsedPrivateBathroom.stages.wondrously_impressive_bathroom.label>Göz kamaştırıcı banyo</UsedPrivateBathroom.stages.wondrously_impressive_bathroom.label>
+  <UsedPrivateBathroom.stages.wondrously_impressive_bathroom.description>Banyom göz kamaştırıcı. Buraya bayılıyorum!</UsedPrivateBathroom.stages.wondrously_impressive_bathroom.description>
+  
+  <UsedPrivateBathroom.stages.decent_bathroom.label>İdare eder banyo</UsedPrivateBathroom.stages.decent_bathroom.label>
+  <UsedPrivateBathroom.stages.decent_bathroom.description>Banyom idare eder. Fena değil.</UsedPrivateBathroom.stages.decent_bathroom.description>
+
+  <DBHRelievedInVacSuit.stages.0.label>Vakum giysisinde ihtiyacımı giderdim</DBHRelievedInVacSuit.stages.0.label>
+  <DBHRelievedInVacSuit.stages.0.description>Müsait başka bir yer yoktu. Ben de vakum giysisinin içine yaptım.</DBHRelievedInVacSuit.stages.0.description>
+
+</LanguageData>

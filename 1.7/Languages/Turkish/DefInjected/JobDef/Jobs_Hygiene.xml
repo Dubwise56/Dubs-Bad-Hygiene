@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TriggerFireSprinkler.reportString>TargetA aktive ediliyor.</TriggerFireSprinkler.reportString>
+  
+  <LoadComposter.reportString>TargetA yükleniyor.</LoadComposter.reportString>
+  <UnloadComposter.reportString>TargetA boşaltılıyor.</UnloadComposter.reportString>
+  <RemoveSewage.reportString>Lağım çamurunu kaldırıyor.</RemoveSewage.reportString>
+  
+  <UseToilet.reportString>TargetA kullanıyor.</UseToilet.reportString>
+  
+  <emptyLatrine.reportString>TargetA boşaltıyor.</emptyLatrine.reportString>
+  <emptySeptictank.reportString>TargetA boşaltıyor.</emptySeptictank.reportString>
+  
+  <WatchWashingMachine.reportString>Makinenin döngülerini izliyor.</WatchWashingMachine.reportString>
+  
+  <DBHDrinkFromGround.reportString>Yağmur suyu içiyor.</DBHDrinkFromGround.reportString>
+  <DBHDrinkFromBasin.reportString>TargetA üzerinden su içiyor.</DBHDrinkFromBasin.reportString>
+  <DBHAdministerFluids.reportString>TargetA için su içmesine yardım ediyor.</DBHAdministerFluids.reportString>
+  
+  <haveWildPoo.reportString>Tuvalete yetişemedi.</haveWildPoo.reportString>
+  
+  <useWashBucket.reportString>TargetA ile yıkanıyor.</useWashBucket.reportString>
+  <takeShower.reportString>TargetA ile duş alıyor.</takeShower.reportString>
+  <takeBath.reportString>Banyo yapıyor.</takeBath.reportString>
+  
+  <washHands.reportString>Ellerini yıkıyor.</washHands.reportString>
+  <clearBlockage.reportString>TargetA üzerindeki tıkanıklığı gideriyor.</clearBlockage.reportString>
+  
+  <washPatient.reportString>TargetA yıkıyor.</washPatient.reportString>
+  <cleanBedpan.reportString>Lazımlığı temizliyor.</cleanBedpan.reportString>
+  
+  <LoadFridge.reportString>TargetA dolduruyor.</LoadFridge.reportString>
+  <LoadWashing.reportString>TargetA dolduruyor.</LoadWashing.reportString>
+  <UnloadWashing.reportString>TargetA boşaltıyor.</UnloadWashing.reportString>
+  <washAtCell.reportString>Yıkanıyor.</washAtCell.reportString>
+  <RefillTub.reportString>Leğeni dolduruyor.</RefillTub.reportString>
+  <TipOverSewage.reportString>TargetA deviriyor.</TipOverSewage.reportString>
+  
+  <DBHRelieveInVacSuit.reportString>vakum giysisinin içinde ihtiyacını gideriyor</DBHRelieveInVacSuit.reportString>
+
+</LanguageData>

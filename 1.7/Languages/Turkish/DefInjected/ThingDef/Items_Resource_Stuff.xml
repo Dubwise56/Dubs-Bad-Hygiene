@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BedPan.label>Lazımlık</BedPan.label>
+  <BedPan.description>Yatalak hastaların tuvalet ihtiyaçları için kullandığı bir kap.</BedPan.description>
+
+  <FecalSludge.label>Lağım çamuru</FecalSludge.label>
+  <FecalSludge.description>Lağım çamuru dolu bir varil. Depolanabilir, yakılabilir veya biyokatıya dönüştürülüp gübre yapılabilir.</FecalSludge.description>
+
+  <Biosolids.label>Biyokatılar</Biosolids.label>
+  <Biosolids.description>Toprak için kullanılabilir bir biyokatı gübre.</Biosolids.description>
+
+</LanguageData>

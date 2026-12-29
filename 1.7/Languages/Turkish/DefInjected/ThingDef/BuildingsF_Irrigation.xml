@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Irrigation -->
+
+  <IrrigationSprinkler.label>Sulama fıskiyesi</IrrigationSprinkler.label>
+  <IrrigationSprinkler.description>Her sabah çevredeki bölgeyi sular ve toprağın verimliliğini gün boyunca artırır. Sulama esnasında yüksek miktarda su tüketir.</IrrigationSprinkler.description>
+
+  <FireSprinkler.label>Yangın fıskiyesi</FireSprinkler.label>
+  <FireSprinkler.description>Yangında veya manuel olarak tetiklenir; yüksek basınçlı suyla alevleri söndürür.</FireSprinkler.description>
+
+  <plumbingValve.label>Boru valfi</plumbingValve.label>
+  <plumbingValve.description>Borular arasındaki bağlantıyı açar veya kapatır.</plumbingValve.description>
+
+  <BiosolidsComposter.label>Biyokatı kompostlaştırıcı</BiosolidsComposter.label>
+  <BiosolidsComposter.description>Çevredeki tarıma elverişli alanların verimliliğini artırmak için lağım çamurunu gübreye çeviren bir kompostlaştırıcı.</BiosolidsComposter.description>
+
+  <BiosolidFertilizer.label>Biyokatı gübre</BiosolidFertilizer.label>
+  <BiosolidFertilizer.description>Biyokatı gübre ile işlenmiş toprak alanı. Toprağın verimliliğini artırır. Yaklaşık 1 yıl boyunca etkisini korur.</BiosolidFertilizer.description>
+
+</LanguageData>

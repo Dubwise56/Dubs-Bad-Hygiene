@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<ThirstRateMultiplier.label>Susama hız çarpanı</ThirstRateMultiplier.label>
+<ThirstRateMultiplier.description>Susuzluk ihtiyacının ne kadar hızlı artacağı.</ThirstRateMultiplier.description>
+<HygieneRateMultiplier.label>Hijyen hız çarpanı</HygieneRateMultiplier.label>
+<HygieneRateMultiplier.description>Hijyen ihtiyacının ne kadar hızlı artacağı.</HygieneRateMultiplier.description>
+<BladderRateMultiplier.label>Tuvalet ihtiyacı dolma hız çarpanı</BladderRateMultiplier.label>
+<BladderRateMultiplier.description>Tuvalet ihtiyacının ne kadar hızlı dolacağı.</BladderRateMultiplier.description>
+</LanguageData>

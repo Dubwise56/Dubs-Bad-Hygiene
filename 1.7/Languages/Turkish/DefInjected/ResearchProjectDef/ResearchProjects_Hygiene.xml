@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Plumbing.label>Tesisat</Plumbing.label>
+  <Plumbing.description>Su sağlamak için boruları ve diğer tesisat gereçlerini, ayrıca depolama tanklarını kullan.</Plumbing.description>
+  
+  <ElectricPumps.label>Elektrikli pompalar</ElectricPumps.label>
+  <ElectricPumps.description>Basınçlı suyun sürekli pompalanması için elektrikli su pompaları.</ElectricPumps.description>
+  
+  <DeepWells.label>Derin kuyular</DeepWells.label>
+  <DeepWells.description>Daha derindeki yeraltı sularına erişmek için daha derin kuyular kaz.</DeepWells.description>
+  
+  <LargeWaterPumps.label>Devasa ölçekli pompalar</LargeWaterPumps.label>
+  <LargeWaterPumps.description>Endüstriyel boyuttaki su pompaları ve tankları inşa et!</LargeWaterPumps.description>
+  
+  <AdvancedShowers.label>Modern duşakabinler</AdvancedShowers.label>
+  <AdvancedShowers.description>Duş süresini yarıya indiren ve konforu artıran elektrikli duşakabinler inşa et.</AdvancedShowers.description>
+  
+  <AdvancedToilets.label>Akıllı tuvaletler</AdvancedToilets.label>
+  <AdvancedToilets.description>Normal tuvaletlerin kullandığının yarısı kadar su kullanıp konforu artıran akıllı tuvaletler inşa et.</AdvancedToilets.description>
+  
+  <HotTubs.label>Jakuziler</HotTubs.label>
+  <HotTubs.description>Hidroterapi, rahatlama ve eğlence için kullanılabilecek jakuziler inşa et.</HotTubs.description>
+  
+  <SepticTanks.label>Septik tanklar</SepticTanks.label>
+  <SepticTanks.description>Borulardaki lağımı toplayan ve kısmi su arıtımı yapmaya olanak sunan septik tanklar inşa et.</SepticTanks.description>
+
+  <SewageSludgeComposting.label>Lağım çamurunu gübreleme</SewageSludgeComposting.label>
+  <SewageSludgeComposting.description>Düzgünce arındırıldığında ve işlendiğinde lağım çamuru, gübre olarak kullanılabilecek besin açısından zengin biyokatılara dönüşür.</SewageSludgeComposting.description>
+  
+  <WaterFiltration.label>Su filtreleme</WaterFiltration.label>
+  <WaterFiltration.description>Suyu arındırıp hastalık risklerini ortadan kaldıran su filtre sistemleri inşa et.</WaterFiltration.description>
+    
+  <CentralHeating.label>Merkezi ısıtma</CentralHeating.label>
+  <CentralHeating.description>Odun ve gaz yakıtlı kazanlar, sıcak su tankları ve radyatörler inşa et.</CentralHeating.description>
+
+  <PoweredHeating.label>Elektrikli kazanlar</PoweredHeating.label>
+  <PoweredHeating.description>Isı üzerinde daha iyi bir kontrol için elektrikli kazanlar ve termostatlar inşa et.</PoweredHeating.description>
+
+
+  <GeothermHeater.label>Jeotermal ısıtma</GeothermHeater.label>
+  <GeothermHeater.description>Gayzerlerin üzerine kurulup ürettikleri ısının sıcak su tanklarında ve merkezi ısıtmada kullanılabildiği jeotermal ısıtıcılar inşa et.</GeothermHeater.description>
+
+  <Saunas.label>Saunalar</Saunas.label>
+  <Saunas.description>Saunaya sahip özel bir oda inşa et. Düzenli kullanım kalp krizi riskini azaltabilir.</Saunas.description>
+
+  <MultiSplitAirCon.label>Klima sistemi</MultiSplitAirCon.label>
+  <MultiSplitAirCon.description>Dış ünitelerle bağlanıp buzdolaplarında ve iç ünitelerde kullanılabilecek çok bölmeli klimalar inşa et.</MultiSplitAirCon.description>
+  
+  <Irrigation.label>Fıskiye sistemi</Irrigation.label>
+  <Irrigation.description>Toprağı sulayıp verimliliğini artırabilecek fıskiyeler inşa et.</Irrigation.description>
+
+  <FireSuppression.label>Yangın söndürme sistemi</FireSuppression.label>
+  <FireSuppression.description>Yangın söndürmede kullanılabilecek fıskiyeler inşa et.</FireSuppression.description>
+  
+  <SewageTreatment.label>Lağım arıtımı</SewageTreatment.label>
+  <SewageTreatment.description>Büyük miktarlarda lağımı toplayıp onları hızla arındırabilecek devasa lağım arıtma sistemleri inşa et.</SewageTreatment.description>
+  
+  <WashingMachines.label>Çamaşır makinesi</WashingMachines.label>
+  <WashingMachines.description>Giysilerini yıkamak için çamaşır makineleri inşa et. Yıkandıktan sonra, birinin bunları giyerken öldüğü anlaşılmayacak bile!</WashingMachines.description>
+  
+  <SwimmingPools.label>Yüzme havuzu</SwimmingPools.label>
+  <SwimmingPools.description>Yüzme havuzu inşa etmeyi öğren.</SwimmingPools.description>
+
+  <LogBoilers.label>Odun yakıtlı kazanlar</LogBoilers.label>
+  <LogBoilers.description>Hem odayı hem suyu aynı anda ısıtabilecek odun yakıtlı kazanlar inşa et.</LogBoilers.description>
+
+  <ModernFixtures.label>Modern lavabo tesisatı</ModernFixtures.label>
+  <ModernFixtures.description>Tuvalet ve duşakabin gibi modern lavabo tesisatları inşa et.</ModernFixtures.description>
+
+  <HygieneBionics.label>Hijyen biyonikleri</HygieneBionics.label>
+  <HygieneBionics.description>Vücut atıklarının işlenmesine ve kişisel hijyenin yönetilmesine yardım eden biyonikler üret.</HygieneBionics.description>
+
+  <!-- EN: spacer hygiene recycling -->
+  <SpacerHygieneRecycling.label>Uzay çağı hijyenik geri dönüştürücü</SpacerHygieneRecycling.label>
+  <!-- EN: Compact high-efficiency recycling nodes that recover and reuse water from showers and sinks. -->
+  <SpacerHygieneRecycling.description>Duşta ve lavaboda kullanılan suyu toplayıp tekrar kullanmaya yarayan kompakt ve yüksek verimliliğe sahip geri dönüşüm sistemi.</SpacerHygieneRecycling.description>
+
+  <!-- EN: asteroid cryo mining -->
+  <AsteroidCryoMining.label>Kriyojenik asteroit madenciliği</AsteroidCryoMining.label>
+  <!-- EN: Extract and sublimate volatile ices trapped beneath asteroid regolith. -->
+  <AsteroidCryoMining.description>Asteroit regolitinin altında sıkışmış uçucu buzları çıkar ve süblimleştir.</AsteroidCryoMining.description>
+
+</LanguageData>
